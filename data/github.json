@@ -1,17 +1,56 @@
 {
-  "generatedAt": "2026-11-16T15:50:04.433Z",
+  "generatedAt": "2026-11-23T18:12:41.469Z",
   "profile": {
     "login": "SamoTech",
     "name": "Ossama Hashim",
     "bio": "I build practical AI systems, automation workflows, and scalable backend architectures.\r\n\r\nMy work focuses on production-ready agent orchestration, marketplace ",
     "avatar": "https://avatars.githubusercontent.com/u/5285768?v=4",
     "htmlUrl": "https://github.com/SamoTech",
-    "followers": 249,
-    "following": 323,
-    "publicRepos": 43,
+    "followers": 258,
+    "following": 344,
+    "publicRepos": 44,
     "createdAt": "2013-08-22T10:20:56Z"
   },
   "repositories": [
+    {
+      "name": "ossama-hashim-portfolio",
+      "fullName": "SamoTech/ossama-hashim-portfolio",
+      "description": "Ossama Hashim Portfolio",
+      "url": "https://github.com/SamoTech/ossama-hashim-portfolio",
+      "homepage": null,
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "updatedAt": "2026-11-23T13:22:12Z",
+      "pushedAt": "2026-11-23T13:22:08Z"
+    },
+    {
+      "name": "egypt-phone-prices",
+      "fullName": "SamoTech/egypt-phone-prices",
+      "description": "📱 Production-ready smartphone price tracker for Egypt — scrapes Jumia, Noon, B.Tech, Amazon.eg with GSMArena metadata, FastAPI backend, Next.js frontend, Celery scheduler, and full price history.",
+      "url": "https://github.com/SamoTech/egypt-phone-prices",
+      "homepage": "https://egypt-phone-prices.vercel.app",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "updatedAt": "2026-11-20T04:54:54Z",
+      "pushedAt": "2026-11-17T04:00:15Z"
+    },
+    {
+      "name": "DownloadManagerApp",
+      "fullName": "SamoTech/DownloadManagerApp",
+      "description": "DownloadManagerApp",
+      "url": "https://github.com/SamoTech/DownloadManagerApp",
+      "homepage": null,
+      "language": "Kotlin",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "updatedAt": "2026-11-20T04:54:52Z",
+      "pushedAt": "2026-11-18T10:39:33Z"
+    },
     {
       "name": "Radio",
       "fullName": "SamoTech/Radio",
@@ -19,7 +58,7 @@
       "url": "https://github.com/SamoTech/Radio",
       "homepage": "https://samotech.github.io/Radio/",
       "language": "HTML",
-      "stars": 1,
+      "stars": 2,
       "forks": 1,
       "topics": [
         "radio",
@@ -33,21 +72,8 @@
         "radio-streams",
         "sdr"
       ],
-      "updatedAt": "2026-11-12T16:06:01Z",
-      "pushedAt": "2026-11-16T09:51:35Z"
-    },
-    {
-      "name": "DownloadManagerApp",
-      "fullName": "SamoTech/DownloadManagerApp",
-      "description": "DownloadManagerApp",
-      "url": "https://github.com/SamoTech/DownloadManagerApp",
-      "homepage": null,
-      "language": "Kotlin",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "updatedAt": "2026-11-12T11:52:58Z",
-      "pushedAt": "2026-11-16T12:48:54Z"
+      "updatedAt": "2026-11-20T04:54:50Z",
+      "pushedAt": "2026-11-23T10:55:27Z"
     },
     {
       "name": "DRIXL",
@@ -93,7 +119,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-11T16:43:18Z",
-      "pushedAt": "2026-11-15T09:23:27Z"
+      "pushedAt": "2026-11-16T17:38:53Z"
     },
     {
       "name": "skills-tree",
@@ -114,7 +140,7 @@
         "skills"
       ],
       "updatedAt": "2026-11-09T23:57:04Z",
-      "pushedAt": "2026-11-16T13:19:27Z"
+      "pushedAt": "2026-11-23T15:38:33Z"
     },
     {
       "name": "SamoTech",
@@ -127,7 +153,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T16:23:41Z",
-      "pushedAt": "2026-11-09T16:23:36Z"
+      "pushedAt": "2026-11-16T15:50:09Z"
     },
     {
       "name": "RepoSource-Registry",
@@ -140,7 +166,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T10:13:57Z",
-      "pushedAt": "2026-11-16T10:13:40Z"
+      "pushedAt": "2026-11-23T11:14:13Z"
     },
     {
       "name": "samotech.github.io",
@@ -468,19 +494,6 @@
       "topics": [],
       "updatedAt": "2026-04-14T15:46:56Z",
       "pushedAt": "2026-04-14T15:46:52Z"
-    },
-    {
-      "name": "egypt-phone-prices",
-      "fullName": "SamoTech/egypt-phone-prices",
-      "description": "📱 Production-ready smartphone price tracker for Egypt — scrapes Jumia, Noon, B.Tech, Amazon.eg with GSMArena metadata, FastAPI backend, Next.js frontend, Celery scheduler, and full price history.",
-      "url": "https://github.com/SamoTech/egypt-phone-prices",
-      "homepage": "https://egypt-phone-prices.vercel.app",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "updatedAt": "2026-04-14T15:44:48Z",
-      "pushedAt": "2026-04-14T15:44:43Z"
     },
     {
       "name": "opsai",

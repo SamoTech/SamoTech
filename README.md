@@ -37,8 +37,10 @@ I am less interested in collecting technologies and more interested in using the
 
 | Project | Last Updated | Language | Stars |
 |---|---|---|---:|
-| [**Radio**](https://github.com/SamoTech/Radio) | 2026-11-12 | HTML | 1 |
-| [**DownloadManagerApp**](https://github.com/SamoTech/DownloadManagerApp) | 2026-11-12 | Kotlin | 0 |
+| [**ossama-hashim-portfolio**](https://github.com/SamoTech/ossama-hashim-portfolio) | 2026-11-23 | TypeScript | 0 |
+| [**egypt-phone-prices**](https://github.com/SamoTech/egypt-phone-prices) | 2026-11-20 | Python | 1 |
+| [**DownloadManagerApp**](https://github.com/SamoTech/DownloadManagerApp) | 2026-11-20 | Kotlin | 1 |
+| [**Radio**](https://github.com/SamoTech/Radio) | 2026-11-20 | HTML | 2 |
 | [**DRIXL**](https://github.com/SamoTech/DRIXL) | 2026-11-12 | Python | 3 |
 | [**SamoQueue**](https://github.com/SamoTech/SamoQueue) | 2026-11-12 | Python | 0 |
 | [**ebay-store**](https://github.com/SamoTech/ebay-store) | 2026-11-11 | TypeScript | 2 |
@@ -55,8 +57,6 @@ I am less interested in collecting technologies and more interested in using the
 | [**CI-Detective**](https://github.com/SamoTech/CI-Detective) | 2026-09-14 | Python | 0 |
 | [**samo-iptv-player**](https://github.com/SamoTech/samo-iptv-player) | 2026-08-25 | Dart | 0 |
 | [**memoryos**](https://github.com/SamoTech/memoryos) | 2026-08-02 | Python | 2 |
-| [**Farik**](https://github.com/SamoTech/Farik) | 2026-07-29 | JavaScript | 3 |
-| [**PolicyForge**](https://github.com/SamoTech/PolicyForge) | 2026-06-10 | TypeScript | 0 |
 
 _The table is generated from `data/github.json`; repositories are sorted by GitHub `updated_at`, with forks and archived repositories excluded._
 
