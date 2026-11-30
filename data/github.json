@@ -1,42 +1,50 @@
 {
-  "generatedAt": "2026-11-23T18:12:41.469Z",
+  "generatedAt": "2026-11-30T19:16:31.650Z",
   "profile": {
     "login": "SamoTech",
     "name": "Ossama Hashim",
     "bio": "I build practical AI systems, automation workflows, and scalable backend architectures.\r\n\r\nMy work focuses on production-ready agent orchestration, marketplace ",
     "avatar": "https://avatars.githubusercontent.com/u/5285768?v=4",
     "htmlUrl": "https://github.com/SamoTech",
-    "followers": 258,
-    "following": 344,
-    "publicRepos": 44,
+    "followers": 262,
+    "following": 356,
+    "publicRepos": 46,
     "createdAt": "2013-08-22T10:20:56Z"
   },
   "repositories": [
+    {
+      "name": "skills-tree",
+      "fullName": "SamoTech/skills-tree",
+      "description": "The universal, platform-agnostic skills and capability registry for AI agents — mapping capabilities, skills, implementations, dependencies, evidence, and platform adapters across agent ecosystems.",
+      "url": "https://github.com/SamoTech/skills-tree",
+      "homepage": "https://samotech.github.io/skills-tree/",
+      "language": "Python",
+      "stars": 5,
+      "forks": 3,
+      "topics": [
+        "agent",
+        "ai",
+        "ai-agents",
+        "markdown",
+        "md",
+        "memory-management",
+        "skills"
+      ],
+      "updatedAt": "2026-11-30T06:40:49Z",
+      "pushedAt": "2026-11-30T16:31:51Z"
+    },
     {
       "name": "ossama-hashim-portfolio",
       "fullName": "SamoTech/ossama-hashim-portfolio",
       "description": "Ossama Hashim Portfolio",
       "url": "https://github.com/SamoTech/ossama-hashim-portfolio",
       "homepage": null,
-      "language": "TypeScript",
+      "language": "HTML",
       "stars": 0,
       "forks": 0,
       "topics": [],
-      "updatedAt": "2026-11-23T13:22:12Z",
-      "pushedAt": "2026-11-23T13:22:08Z"
-    },
-    {
-      "name": "egypt-phone-prices",
-      "fullName": "SamoTech/egypt-phone-prices",
-      "description": "📱 Production-ready smartphone price tracker for Egypt — scrapes Jumia, Noon, B.Tech, Amazon.eg with GSMArena metadata, FastAPI backend, Next.js frontend, Celery scheduler, and full price history.",
-      "url": "https://github.com/SamoTech/egypt-phone-prices",
-      "homepage": "https://egypt-phone-prices.vercel.app",
-      "language": "Python",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "updatedAt": "2026-11-20T04:54:54Z",
-      "pushedAt": "2026-11-17T04:00:15Z"
+      "updatedAt": "2026-11-29T22:05:45Z",
+      "pushedAt": "2026-11-29T21:05:41Z"
     },
     {
       "name": "DownloadManagerApp",
@@ -45,11 +53,11 @@
       "url": "https://github.com/SamoTech/DownloadManagerApp",
       "homepage": null,
       "language": "Kotlin",
-      "stars": 1,
+      "stars": 0,
       "forks": 0,
       "topics": [],
-      "updatedAt": "2026-11-20T04:54:52Z",
-      "pushedAt": "2026-11-18T10:39:33Z"
+      "updatedAt": "2026-11-25T10:09:36Z",
+      "pushedAt": "2026-11-26T14:34:26Z"
     },
     {
       "name": "Radio",
@@ -58,7 +66,7 @@
       "url": "https://github.com/SamoTech/Radio",
       "homepage": "https://samotech.github.io/Radio/",
       "language": "HTML",
-      "stars": 2,
+      "stars": 1,
       "forks": 1,
       "topics": [
         "radio",
@@ -72,8 +80,21 @@
         "radio-streams",
         "sdr"
       ],
-      "updatedAt": "2026-11-20T04:54:50Z",
-      "pushedAt": "2026-11-23T10:55:27Z"
+      "updatedAt": "2026-11-25T10:03:50Z",
+      "pushedAt": "2026-11-30T11:41:56Z"
+    },
+    {
+      "name": "egypt-phone-prices",
+      "fullName": "SamoTech/egypt-phone-prices",
+      "description": "📱 Production-ready smartphone price tracker for Egypt — scrapes Jumia, Noon, B.Tech, Amazon.eg with GSMArena metadata, FastAPI backend, Next.js frontend, Celery scheduler, and full price history.",
+      "url": "https://github.com/SamoTech/egypt-phone-prices",
+      "homepage": "https://egypt-phone-prices.vercel.app",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "updatedAt": "2026-11-25T09:32:48Z",
+      "pushedAt": "2026-11-17T04:00:15Z"
     },
     {
       "name": "DRIXL",
@@ -119,28 +140,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-11T16:43:18Z",
-      "pushedAt": "2026-11-16T17:38:53Z"
-    },
-    {
-      "name": "skills-tree",
-      "fullName": "SamoTech/skills-tree",
-      "description": "The universal, platform-agnostic skills and capability registry for AI agents — mapping capabilities, skills, implementations, dependencies, evidence, and platform adapters across agent ecosystems.",
-      "url": "https://github.com/SamoTech/skills-tree",
-      "homepage": "https://samotech.github.io/skills-tree/",
-      "language": "Python",
-      "stars": 4,
-      "forks": 3,
-      "topics": [
-        "agent",
-        "ai",
-        "ai-agents",
-        "markdown",
-        "md",
-        "memory-management",
-        "skills"
-      ],
-      "updatedAt": "2026-11-09T23:57:04Z",
-      "pushedAt": "2026-11-23T15:38:33Z"
+      "pushedAt": "2026-11-23T19:36:55Z"
     },
     {
       "name": "SamoTech",
@@ -153,7 +153,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T16:23:41Z",
-      "pushedAt": "2026-11-16T15:50:09Z"
+      "pushedAt": "2026-11-23T18:12:44Z"
     },
     {
       "name": "RepoSource-Registry",
@@ -166,7 +166,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T10:13:57Z",
-      "pushedAt": "2026-11-23T11:14:13Z"
+      "pushedAt": "2026-11-30T12:10:30Z"
     },
     {
       "name": "samotech.github.io",

@@ -37,14 +37,14 @@ I am less interested in collecting technologies and more interested in using the
 
 | Project | Last Updated | Language | Stars |
 |---|---|---|---:|
-| [**ossama-hashim-portfolio**](https://github.com/SamoTech/ossama-hashim-portfolio) | 2026-11-23 | TypeScript | 0 |
-| [**egypt-phone-prices**](https://github.com/SamoTech/egypt-phone-prices) | 2026-11-20 | Python | 1 |
-| [**DownloadManagerApp**](https://github.com/SamoTech/DownloadManagerApp) | 2026-11-20 | Kotlin | 1 |
-| [**Radio**](https://github.com/SamoTech/Radio) | 2026-11-20 | HTML | 2 |
+| [**skills-tree**](https://github.com/SamoTech/skills-tree) | 2026-11-30 | Python | 5 |
+| [**ossama-hashim-portfolio**](https://github.com/SamoTech/ossama-hashim-portfolio) | 2026-11-29 | HTML | 0 |
+| [**DownloadManagerApp**](https://github.com/SamoTech/DownloadManagerApp) | 2026-11-25 | Kotlin | 0 |
+| [**Radio**](https://github.com/SamoTech/Radio) | 2026-11-25 | HTML | 1 |
+| [**egypt-phone-prices**](https://github.com/SamoTech/egypt-phone-prices) | 2026-11-25 | Python | 0 |
 | [**DRIXL**](https://github.com/SamoTech/DRIXL) | 2026-11-12 | Python | 3 |
 | [**SamoQueue**](https://github.com/SamoTech/SamoQueue) | 2026-11-12 | Python | 0 |
 | [**ebay-store**](https://github.com/SamoTech/ebay-store) | 2026-11-11 | TypeScript | 2 |
-| [**skills-tree**](https://github.com/SamoTech/skills-tree) | 2026-11-09 | Python | 4 |
 | [**SamoTech**](https://github.com/SamoTech/SamoTech) | 2026-11-09 | HTML | 2 |
 | [**RepoSource-Registry**](https://github.com/SamoTech/RepoSource-Registry) | 2026-11-09 | Python | 1 |
 | [**samotech.github.io**](https://github.com/SamoTech/samotech.github.io) | 2026-11-01 | HTML | 2 |
