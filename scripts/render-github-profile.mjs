@@ -66,16 +66,22 @@ const projects = `<section class="section" id="projects" aria-labelledby="projec
   </div>
 </section>`;
 
+const recentRepos = repos
+  .filter(r => r.pushedAt && r.fullName?.toLowerCase() !== 'samotech/samotech')
+  .sort((a, b) => new Date(b.pushedAt) - new Date(a.pushedAt))
+  .slice(0, 8);
 const readmeProjects = `${start}
-## Selected Projects
+## Recent repository activity
 
-> Top 20 repositories by last updated date. This section is generated automatically from GitHub and refreshed by the profile sync workflow.
+Refreshed daily from GitHub. Repositories are ordered by their latest push.
 
-| Project | Last Updated | Language | Stars |
-|---|---|---|---:|
-${featuredRepos.map(r => `| [**${md(r.name)}**](${r.url}) | ${r.updatedAt ? new Date(r.updatedAt).toISOString().slice(0, 10) : 'N/A'} | ${md(r.language || '—')} | ${r.stars || 0} |`).join('\n')}
+${recentRepos.length ? [
+  '| Repository | Last push (UTC) | Language |',
+  '|---|---|---|',
+  ...recentRepos.map(r => `| [${md(r.name)}](${r.url}) | ${new Date(r.pushedAt).toISOString().slice(0, 10)} | ${md(r.language || '—')} |`),
+].join('\n') : 'No recent public repositories to show.'}
 
-_The table is generated from \`data/github.json\`; repositories are sorted by GitHub \`updated_at\`, with forks and archived repositories excluded._
+[See all public repositories](https://github.com/SamoTech?tab=repositories)
 
 ${end}`;
 
@@ -100,7 +106,7 @@ await fs.writeFile('index.html', html);
 
 let readme = await fs.readFile('README.md', 'utf8');
 if (!dynamicRegex.test(readme)) throw new Error('README.md is missing GITHUB-DYNAMIC markers');
-readme = readme.replace(dynamicRegex, readmeProjects);
+readme = readme.replace(dynamicRegex, () => readmeProjects);
 await fs.writeFile('README.md', readme);
 
-console.log(`Rendered top ${featuredRepos.length} of ${repoCount} repositories into index.html and README.md.`);
+console.log(`Rendered ${featuredRepos.length} portfolio cards and ${recentRepos.length} recent repositories in the profile README.`);
