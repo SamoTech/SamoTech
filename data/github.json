@@ -1,17 +1,30 @@
 {
-  "generatedAt": "2026-11-30T19:16:31.650Z",
+  "generatedAt": "2026-12-05T08:56:57.859Z",
   "profile": {
     "login": "SamoTech",
     "name": "Ossama Hashim",
     "bio": "I build practical AI systems, automation workflows, and scalable backend architectures.\r\n\r\nMy work focuses on production-ready agent orchestration, marketplace ",
     "avatar": "https://avatars.githubusercontent.com/u/5285768?v=4",
     "htmlUrl": "https://github.com/SamoTech",
-    "followers": 262,
-    "following": 356,
-    "publicRepos": 46,
+    "followers": 265,
+    "following": 360,
+    "publicRepos": 47,
     "createdAt": "2013-08-22T10:20:56Z"
   },
   "repositories": [
+    {
+      "name": "ossama-hashim-portfolio",
+      "fullName": "SamoTech/ossama-hashim-portfolio",
+      "description": "Ossama Hashim Portfolio",
+      "url": "https://github.com/SamoTech/ossama-hashim-portfolio",
+      "homepage": null,
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "updatedAt": "2026-12-01T12:02:47Z",
+      "pushedAt": "2026-12-03T10:42:31Z"
+    },
     {
       "name": "skills-tree",
       "fullName": "SamoTech/skills-tree",
@@ -31,20 +44,7 @@
         "skills"
       ],
       "updatedAt": "2026-11-30T06:40:49Z",
-      "pushedAt": "2026-11-30T16:31:51Z"
-    },
-    {
-      "name": "ossama-hashim-portfolio",
-      "fullName": "SamoTech/ossama-hashim-portfolio",
-      "description": "Ossama Hashim Portfolio",
-      "url": "https://github.com/SamoTech/ossama-hashim-portfolio",
-      "homepage": null,
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "updatedAt": "2026-11-29T22:05:45Z",
-      "pushedAt": "2026-11-29T21:05:41Z"
+      "pushedAt": "2026-11-30T20:07:05Z"
     },
     {
       "name": "DownloadManagerApp",
@@ -57,7 +57,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-25T10:09:36Z",
-      "pushedAt": "2026-11-26T14:34:26Z"
+      "pushedAt": "2026-12-02T15:01:18Z"
     },
     {
       "name": "Radio",
@@ -81,7 +81,7 @@
         "sdr"
       ],
       "updatedAt": "2026-11-25T10:03:50Z",
-      "pushedAt": "2026-11-30T11:41:56Z"
+      "pushedAt": "2026-12-05T07:36:03Z"
     },
     {
       "name": "egypt-phone-prices",
@@ -140,7 +140,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-11T16:43:18Z",
-      "pushedAt": "2026-11-23T19:36:55Z"
+      "pushedAt": "2026-11-30T20:36:56Z"
     },
     {
       "name": "SamoTech",
@@ -153,7 +153,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T16:23:41Z",
-      "pushedAt": "2026-11-23T18:12:44Z"
+      "pushedAt": "2026-12-05T08:56:49Z"
     },
     {
       "name": "RepoSource-Registry",
