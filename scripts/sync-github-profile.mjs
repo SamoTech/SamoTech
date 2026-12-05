@@ -1,9 +1,10 @@
 import fs from 'node:fs/promises';
 
 const owner = 'SamoTech';
-const repo = 'SamoTech';
 const api = 'https://api.github.com';
 const headers = { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' };
+
+if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
 
 async function github(path) {
   const res = await fetch(`${api}${path}`, { headers });
@@ -16,7 +17,7 @@ const [profile, repos] = await Promise.all([
   github(`/users/${owner}/repos?per_page=100&sort=updated`),
 ]);
 
-const publicRepos = repos.filter(r => !r.fork && !r.archived);
+const publicRepos = repos.filter(r => r.private === false && !r.fork && !r.archived);
 const payload = {
   generatedAt: new Date().toISOString(),
   profile: {

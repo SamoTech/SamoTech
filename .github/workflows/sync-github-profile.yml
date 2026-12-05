@@ -19,6 +19,8 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Sync live GitHub data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/sync-github-profile.mjs
 
       - name: Generate local activity graph
