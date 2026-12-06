@@ -22,8 +22,8 @@ Refreshed daily from GitHub. Repositories are ordered by their latest push.
 
 | Repository | Last push (UTC) | Language |
 |---|---|---|
-| [Radio](https://github.com/SamoTech/Radio) | 2026-12-05 | HTML |
-| [ossama-hashim-portfolio](https://github.com/SamoTech/ossama-hashim-portfolio) | 2026-12-03 | TypeScript |
+| [ossama-hashim-portfolio](https://github.com/SamoTech/ossama-hashim-portfolio) | 2026-12-06 | TypeScript |
+| [Radio](https://github.com/SamoTech/Radio) | 2026-12-06 | HTML |
 | [DownloadManagerApp](https://github.com/SamoTech/DownloadManagerApp) | 2026-12-02 | Kotlin |
 | [ebay-store](https://github.com/SamoTech/ebay-store) | 2026-11-30 | TypeScript |
 | [skills-tree](https://github.com/SamoTech/skills-tree) | 2026-11-30 | Python |
