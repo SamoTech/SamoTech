@@ -22,12 +22,12 @@ Refreshed daily from GitHub. Repositories are ordered by their latest push.
 
 | Repository | Last push (UTC) | Language |
 |---|---|---|
+| [DownloadManagerApp](https://github.com/SamoTech/DownloadManagerApp) | 2026-12-07 | Kotlin |
+| [skills-tree](https://github.com/SamoTech/skills-tree) | 2026-12-07 | Python |
+| [RepoSource-Registry](https://github.com/SamoTech/RepoSource-Registry) | 2026-12-07 | Python |
+| [Radio](https://github.com/SamoTech/Radio) | 2026-12-07 | HTML |
 | [ossama-hashim-portfolio](https://github.com/SamoTech/ossama-hashim-portfolio) | 2026-12-06 | TypeScript |
-| [Radio](https://github.com/SamoTech/Radio) | 2026-12-06 | HTML |
-| [DownloadManagerApp](https://github.com/SamoTech/DownloadManagerApp) | 2026-12-02 | Kotlin |
 | [ebay-store](https://github.com/SamoTech/ebay-store) | 2026-11-30 | TypeScript |
-| [skills-tree](https://github.com/SamoTech/skills-tree) | 2026-11-30 | Python |
-| [RepoSource-Registry](https://github.com/SamoTech/RepoSource-Registry) | 2026-11-30 | Python |
 | [egypt-phone-prices](https://github.com/SamoTech/egypt-phone-prices) | 2026-11-17 | Python |
 | [SamoQueue](https://github.com/SamoTech/SamoQueue) | 2026-11-12 | Python |
 

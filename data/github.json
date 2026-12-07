@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T15:41:18.065Z",
+  "generatedAt": "2026-12-07T19:37:46.020Z",
   "profile": {
     "login": "SamoTech",
     "name": "Ossama Hashim",
     "bio": "I build practical AI systems, automation workflows, and scalable backend architectures.\r\n\r\nMy work focuses on production-ready agent orchestration, marketplace ",
     "avatar": "https://avatars.githubusercontent.com/u/5285768?v=4",
     "htmlUrl": "https://github.com/SamoTech",
-    "followers": 267,
+    "followers": 268,
     "following": 360,
     "publicRepos": 47,
     "createdAt": "2013-08-22T10:20:56Z"
@@ -44,7 +44,7 @@
         "skills"
       ],
       "updatedAt": "2026-11-30T06:40:49Z",
-      "pushedAt": "2026-11-30T20:07:05Z"
+      "pushedAt": "2026-12-07T16:37:32Z"
     },
     {
       "name": "DownloadManagerApp",
@@ -57,7 +57,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-25T10:09:36Z",
-      "pushedAt": "2026-12-02T15:01:18Z"
+      "pushedAt": "2026-12-07T18:11:45Z"
     },
     {
       "name": "Radio",
@@ -81,7 +81,7 @@
         "sdr"
       ],
       "updatedAt": "2026-11-25T10:03:50Z",
-      "pushedAt": "2026-12-06T10:33:02Z"
+      "pushedAt": "2026-12-07T11:40:21Z"
     },
     {
       "name": "egypt-phone-prices",
@@ -153,7 +153,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T16:23:41Z",
-      "pushedAt": "2026-12-05T08:56:59Z"
+      "pushedAt": "2026-12-06T15:41:20Z"
     },
     {
       "name": "RepoSource-Registry",
@@ -166,7 +166,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T10:13:57Z",
-      "pushedAt": "2026-11-30T12:10:30Z"
+      "pushedAt": "2026-12-07T12:05:40Z"
     },
     {
       "name": "samotech.github.io",
