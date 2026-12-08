@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T19:37:46.020Z",
+  "generatedAt": "2026-12-08T18:30:44.086Z",
   "profile": {
     "login": "SamoTech",
     "name": "Ossama Hashim",
     "bio": "I build practical AI systems, automation workflows, and scalable backend architectures.\r\n\r\nMy work focuses on production-ready agent orchestration, marketplace ",
     "avatar": "https://avatars.githubusercontent.com/u/5285768?v=4",
     "htmlUrl": "https://github.com/SamoTech",
-    "followers": 268,
-    "following": 360,
+    "followers": 267,
+    "following": 366,
     "publicRepos": 47,
     "createdAt": "2013-08-22T10:20:56Z"
   },
@@ -23,7 +23,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-12-01T12:02:47Z",
-      "pushedAt": "2026-12-06T13:53:08Z"
+      "pushedAt": "2026-12-08T16:09:56Z"
     },
     {
       "name": "skills-tree",
@@ -44,7 +44,7 @@
         "skills"
       ],
       "updatedAt": "2026-11-30T06:40:49Z",
-      "pushedAt": "2026-12-07T16:37:32Z"
+      "pushedAt": "2026-12-07T20:38:30Z"
     },
     {
       "name": "DownloadManagerApp",
@@ -57,7 +57,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-25T10:09:36Z",
-      "pushedAt": "2026-12-07T18:11:45Z"
+      "pushedAt": "2026-12-08T10:00:05Z"
     },
     {
       "name": "Radio",
@@ -81,7 +81,7 @@
         "sdr"
       ],
       "updatedAt": "2026-11-25T10:03:50Z",
-      "pushedAt": "2026-12-07T11:40:21Z"
+      "pushedAt": "2026-12-08T18:07:48Z"
     },
     {
       "name": "egypt-phone-prices",
@@ -94,7 +94,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-25T09:32:48Z",
-      "pushedAt": "2026-11-17T04:00:15Z"
+      "pushedAt": "2026-12-08T13:22:28Z"
     },
     {
       "name": "DRIXL",
@@ -140,7 +140,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-11T16:43:18Z",
-      "pushedAt": "2026-11-30T20:36:56Z"
+      "pushedAt": "2026-12-08T13:26:59Z"
     },
     {
       "name": "SamoTech",
@@ -153,7 +153,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T16:23:41Z",
-      "pushedAt": "2026-12-06T15:41:20Z"
+      "pushedAt": "2026-12-07T19:37:48Z"
     },
     {
       "name": "RepoSource-Registry",
@@ -374,7 +374,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-06-10T15:54:14Z",
-      "pushedAt": "2026-06-10T15:48:40Z"
+      "pushedAt": "2026-12-08T12:46:16Z"
     },
     {
       "name": "ai-model-router",
@@ -480,7 +480,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-04-14T15:47:51Z",
-      "pushedAt": "2026-04-14T15:47:47Z"
+      "pushedAt": "2026-12-08T12:23:50Z"
     },
     {
       "name": "mikrotik-telegram-bot",
@@ -599,7 +599,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-04-14T15:00:18Z",
-      "pushedAt": "2026-04-14T15:00:08Z"
+      "pushedAt": "2026-12-08T12:46:35Z"
     }
   ]
 }
