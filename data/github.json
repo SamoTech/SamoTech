@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-09T21:03:08.297Z",
+  "generatedAt": "2026-12-10T22:48:42.144Z",
   "profile": {
     "login": "SamoTech",
     "name": "Ossama Hashim",
     "bio": "I build practical AI systems, automation workflows, and scalable backend architectures.\r\n\r\nMy work focuses on production-ready agent orchestration, marketplace ",
     "avatar": "https://avatars.githubusercontent.com/u/5285768?v=4",
     "htmlUrl": "https://github.com/SamoTech",
-    "followers": 266,
-    "following": 363,
+    "followers": 265,
+    "following": 362,
     "publicRepos": 47,
     "createdAt": "2013-08-22T10:20:56Z"
   },
@@ -94,7 +94,7 @@
         "sdr"
       ],
       "updatedAt": "2026-11-25T10:03:50Z",
-      "pushedAt": "2026-12-09T20:40:32Z"
+      "pushedAt": "2026-12-10T17:00:14Z"
     },
     {
       "name": "egypt-phone-prices",
@@ -166,7 +166,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T16:23:41Z",
-      "pushedAt": "2026-12-08T18:30:46Z"
+      "pushedAt": "2026-12-09T21:03:10Z"
     },
     {
       "name": "RepoSource-Registry",
