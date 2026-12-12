@@ -1,17 +1,30 @@
 {
-  "generatedAt": "2026-12-11T23:34:08.813Z",
+  "generatedAt": "2026-12-12T22:14:25.803Z",
   "profile": {
     "login": "SamoTech",
     "name": "Ossama Hashim",
     "bio": "I build practical AI systems, automation workflows, and scalable backend architectures.\r\n\r\nMy work focuses on production-ready agent orchestration, marketplace ",
     "avatar": "https://avatars.githubusercontent.com/u/5285768?v=4",
     "htmlUrl": "https://github.com/SamoTech",
-    "followers": 265,
+    "followers": 278,
     "following": 362,
     "publicRepos": 47,
     "createdAt": "2013-08-22T10:20:56Z"
   },
   "repositories": [
+    {
+      "name": "egypt-phone-prices",
+      "fullName": "SamoTech/egypt-phone-prices",
+      "description": "📱 Production-ready smartphone price tracker for Egypt — scrapes Jumia, Noon, B.Tech, Amazon.eg with GSMArena metadata, FastAPI backend, Next.js frontend, Celery scheduler, and full price history.",
+      "url": "https://github.com/SamoTech/egypt-phone-prices",
+      "homepage": "https://egypt-phone-prices.vercel.app",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "updatedAt": "2026-12-12T11:59:29Z",
+      "pushedAt": "2026-12-08T13:22:28Z"
+    },
     {
       "name": "opsai",
       "fullName": "SamoTech/opsai",
@@ -36,7 +49,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-12-01T12:02:47Z",
-      "pushedAt": "2026-12-11T17:02:56Z"
+      "pushedAt": "2026-12-12T16:49:18Z"
     },
     {
       "name": "skills-tree",
@@ -94,20 +107,7 @@
         "sdr"
       ],
       "updatedAt": "2026-11-25T10:03:50Z",
-      "pushedAt": "2026-12-11T18:19:19Z"
-    },
-    {
-      "name": "egypt-phone-prices",
-      "fullName": "SamoTech/egypt-phone-prices",
-      "description": "📱 Production-ready smartphone price tracker for Egypt — scrapes Jumia, Noon, B.Tech, Amazon.eg with GSMArena metadata, FastAPI backend, Next.js frontend, Celery scheduler, and full price history.",
-      "url": "https://github.com/SamoTech/egypt-phone-prices",
-      "homepage": "https://egypt-phone-prices.vercel.app",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "updatedAt": "2026-11-25T09:32:48Z",
-      "pushedAt": "2026-12-08T13:22:28Z"
+      "pushedAt": "2026-12-12T21:59:07Z"
     },
     {
       "name": "DRIXL",
@@ -166,7 +166,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T16:23:41Z",
-      "pushedAt": "2026-12-10T22:48:45Z"
+      "pushedAt": "2026-12-11T23:34:11Z"
     },
     {
       "name": "RepoSource-Registry",
