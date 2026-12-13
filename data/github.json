@@ -1,17 +1,39 @@
 {
-  "generatedAt": "2026-12-12T22:14:25.803Z",
+  "generatedAt": "2026-12-13T21:41:16.544Z",
   "profile": {
     "login": "SamoTech",
     "name": "Ossama Hashim",
     "bio": "I build practical AI systems, automation workflows, and scalable backend architectures.\r\n\r\nMy work focuses on production-ready agent orchestration, marketplace ",
     "avatar": "https://avatars.githubusercontent.com/u/5285768?v=4",
     "htmlUrl": "https://github.com/SamoTech",
-    "followers": 278,
-    "following": 362,
+    "followers": 275,
+    "following": 361,
     "publicRepos": 47,
     "createdAt": "2013-08-22T10:20:56Z"
   },
   "repositories": [
+    {
+      "name": "PolicyForge",
+      "fullName": "SamoTech/PolicyForge",
+      "description": "🔥 The Ultimate Microsoft Group Policy Intelligence Platform — GPO, ADMX, Intune CSP, Registry mappings, PowerShell translations, and deployment templates for Windows environments.",
+      "url": "https://github.com/SamoTech/PolicyForge",
+      "homepage": "https://policy-forge-wheat.vercel.app",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "admx",
+        "gpo",
+        "group-policy",
+        "intune",
+        "powershell",
+        "sysadmin",
+        "windows-hardening",
+        "windows-security"
+      ],
+      "updatedAt": "2026-12-13T17:05:24Z",
+      "pushedAt": "2026-07-24T01:33:32Z"
+    },
     {
       "name": "egypt-phone-prices",
       "fullName": "SamoTech/egypt-phone-prices",
@@ -107,7 +129,7 @@
         "sdr"
       ],
       "updatedAt": "2026-11-25T10:03:50Z",
-      "pushedAt": "2026-12-12T21:59:07Z"
+      "pushedAt": "2026-12-13T16:08:12Z"
     },
     {
       "name": "DRIXL",
@@ -166,7 +188,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T16:23:41Z",
-      "pushedAt": "2026-12-11T23:34:11Z"
+      "pushedAt": "2026-12-12T22:14:27Z"
     },
     {
       "name": "RepoSource-Registry",
@@ -353,28 +375,6 @@
       ],
       "updatedAt": "2026-07-29T05:45:15Z",
       "pushedAt": "2026-04-14T15:25:41Z"
-    },
-    {
-      "name": "PolicyForge",
-      "fullName": "SamoTech/PolicyForge",
-      "description": "🔥 The Ultimate Microsoft Group Policy Intelligence Platform — GPO, ADMX, Intune CSP, Registry mappings, PowerShell translations, and deployment templates for Windows environments.",
-      "url": "https://github.com/SamoTech/PolicyForge",
-      "homepage": "https://policy-forge-wheat.vercel.app",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "admx",
-        "gpo",
-        "group-policy",
-        "intune",
-        "powershell",
-        "sysadmin",
-        "windows-hardening",
-        "windows-security"
-      ],
-      "updatedAt": "2026-06-10T15:55:17Z",
-      "pushedAt": "2026-07-24T01:33:32Z"
     },
     {
       "name": "Wazivo",
