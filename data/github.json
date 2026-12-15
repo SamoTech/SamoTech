@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:41:16.544Z",
+  "generatedAt": "2026-12-15T01:48:46.147Z",
   "profile": {
     "login": "SamoTech",
     "name": "Ossama Hashim",
@@ -7,11 +7,24 @@
     "avatar": "https://avatars.githubusercontent.com/u/5285768?v=4",
     "htmlUrl": "https://github.com/SamoTech",
     "followers": 275,
-    "following": 361,
+    "following": 360,
     "publicRepos": 47,
     "createdAt": "2013-08-22T10:20:56Z"
   },
   "repositories": [
+    {
+      "name": "mikrotik-blocker",
+      "fullName": "SamoTech/mikrotik-blocker",
+      "description": "Production-ready web app to block websites on MikroTik routers using IP address lists — with DNS resolution, bulk input, RSC export, and optional API push",
+      "url": "https://github.com/SamoTech/mikrotik-blocker",
+      "homepage": "https://mikrotik-blocker.vercel.app",
+      "language": "JavaScript",
+      "stars": 8,
+      "forks": 0,
+      "topics": [],
+      "updatedAt": "2026-12-14T22:04:45Z",
+      "pushedAt": "2026-10-11T12:48:33Z"
+    },
     {
       "name": "PolicyForge",
       "fullName": "SamoTech/PolicyForge",
@@ -71,7 +84,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-12-01T12:02:47Z",
-      "pushedAt": "2026-12-12T16:49:18Z"
+      "pushedAt": "2026-12-14T16:13:08Z"
     },
     {
       "name": "skills-tree",
@@ -92,7 +105,7 @@
         "skills"
       ],
       "updatedAt": "2026-11-30T06:40:49Z",
-      "pushedAt": "2026-12-07T20:38:30Z"
+      "pushedAt": "2026-12-14T21:56:49Z"
     },
     {
       "name": "DownloadManagerApp",
@@ -129,7 +142,7 @@
         "sdr"
       ],
       "updatedAt": "2026-11-25T10:03:50Z",
-      "pushedAt": "2026-12-13T16:08:12Z"
+      "pushedAt": "2026-12-14T17:33:17Z"
     },
     {
       "name": "DRIXL",
@@ -188,7 +201,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T16:23:41Z",
-      "pushedAt": "2026-12-12T22:14:27Z"
+      "pushedAt": "2026-12-13T21:41:19Z"
     },
     {
       "name": "RepoSource-Registry",
@@ -201,7 +214,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T10:13:57Z",
-      "pushedAt": "2026-12-07T12:05:40Z"
+      "pushedAt": "2026-12-14T17:59:32Z"
     },
     {
       "name": "samotech.github.io",
@@ -268,19 +281,6 @@
       "topics": [],
       "updatedAt": "2026-10-17T16:01:39Z",
       "pushedAt": "2026-04-14T15:59:47Z"
-    },
-    {
-      "name": "mikrotik-blocker",
-      "fullName": "SamoTech/mikrotik-blocker",
-      "description": "Production-ready web app to block websites on MikroTik routers using IP address lists — with DNS resolution, bulk input, RSC export, and optional API push",
-      "url": "https://github.com/SamoTech/mikrotik-blocker",
-      "homepage": "https://mikrotik-blocker.vercel.app",
-      "language": "JavaScript",
-      "stars": 7,
-      "forks": 0,
-      "topics": [],
-      "updatedAt": "2026-10-11T12:48:38Z",
-      "pushedAt": "2026-10-11T12:48:33Z"
     },
     {
       "name": "devlens",

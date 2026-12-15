@@ -22,14 +22,14 @@ Refreshed daily from GitHub. Repositories are ordered by their latest push.
 
 | Repository | Last push (UTC) | Language |
 |---|---|---|
-| [Radio](https://github.com/SamoTech/Radio) | 2026-12-13 | HTML |
-| [ossama-hashim-portfolio](https://github.com/SamoTech/ossama-hashim-portfolio) | 2026-12-12 | TypeScript |
+| [skills-tree](https://github.com/SamoTech/skills-tree) | 2026-12-14 | Python |
+| [RepoSource-Registry](https://github.com/SamoTech/RepoSource-Registry) | 2026-12-14 | Python |
+| [Radio](https://github.com/SamoTech/Radio) | 2026-12-14 | HTML |
+| [ossama-hashim-portfolio](https://github.com/SamoTech/ossama-hashim-portfolio) | 2026-12-14 | TypeScript |
 | [ebay-store](https://github.com/SamoTech/ebay-store) | 2026-12-08 | TypeScript |
 | [egypt-phone-prices](https://github.com/SamoTech/egypt-phone-prices) | 2026-12-08 | Python |
 | [notevo](https://github.com/SamoTech/notevo) | 2026-12-08 | TypeScript |
 | [Wazivo](https://github.com/SamoTech/Wazivo) | 2026-12-08 | TypeScript |
-| [DataCenterAIOps](https://github.com/SamoTech/DataCenterAIOps) | 2026-12-08 | TypeScript |
-| [DownloadManagerApp](https://github.com/SamoTech/DownloadManagerApp) | 2026-12-08 | Kotlin |
 
 [See all public repositories](https://github.com/SamoTech?tab=repositories)
 
