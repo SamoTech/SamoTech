@@ -1,17 +1,30 @@
 {
-  "generatedAt": "2026-12-20T12:20:47.441Z",
+  "generatedAt": "2026-12-21T15:26:59.612Z",
   "profile": {
     "login": "SamoTech",
     "name": "Ossama Hashim",
     "bio": "I build practical AI systems, automation workflows, and scalable backend architectures.\r\n\r\nMy work focuses on production-ready agent orchestration, marketplace ",
     "avatar": "https://avatars.githubusercontent.com/u/5285768?v=4",
     "htmlUrl": "https://github.com/SamoTech",
-    "followers": 278,
-    "following": 359,
-    "publicRepos": 47,
+    "followers": 285,
+    "following": 358,
+    "publicRepos": 48,
     "createdAt": "2013-08-22T10:20:56Z"
   },
   "repositories": [
+    {
+      "name": "tasleem",
+      "fullName": "SamoTech/tasleem",
+      "description": "Long-term memory and confirmed handoffs between AI tools. Plain Markdown, no server, works with chat apps too.",
+      "url": "https://github.com/SamoTech/tasleem",
+      "homepage": null,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "updatedAt": "2026-12-20T19:17:32Z",
+      "pushedAt": "2026-12-20T19:11:06Z"
+    },
     {
       "name": "mikrotik-blocker",
       "fullName": "SamoTech/mikrotik-blocker",
@@ -84,7 +97,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-12-01T12:02:47Z",
-      "pushedAt": "2026-12-18T16:01:36Z"
+      "pushedAt": "2026-12-21T13:18:07Z"
     },
     {
       "name": "skills-tree",
@@ -105,7 +118,7 @@
         "skills"
       ],
       "updatedAt": "2026-11-30T06:40:49Z",
-      "pushedAt": "2026-12-15T19:24:28Z"
+      "pushedAt": "2026-12-21T12:33:08Z"
     },
     {
       "name": "DownloadManagerApp",
@@ -142,7 +155,7 @@
         "sdr"
       ],
       "updatedAt": "2026-11-25T10:03:50Z",
-      "pushedAt": "2026-12-20T11:59:44Z"
+      "pushedAt": "2026-12-21T14:56:54Z"
     },
     {
       "name": "DRIXL",
@@ -201,7 +214,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T16:23:41Z",
-      "pushedAt": "2026-12-19T12:12:36Z"
+      "pushedAt": "2026-12-20T12:20:49Z"
     },
     {
       "name": "RepoSource-Registry",
@@ -214,7 +227,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T10:13:57Z",
-      "pushedAt": "2026-12-14T17:59:32Z"
+      "pushedAt": "2026-12-21T09:27:12Z"
     },
     {
       "name": "samotech.github.io",
