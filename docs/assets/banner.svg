@@ -1,30 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#161b22"/>
-    </linearGradient>
-    <linearGradient id="stripe" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#01696f" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#01696f" stop-opacity="0.4"/>
-    </linearGradient>
-    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#01696f" stop-opacity="0.15"/>
-      <stop offset="60%" stop-color="#01696f" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <rect width="900" height="200" fill="url(#bg)" rx="12"/>
-  <rect width="500" height="200" fill="url(#glow)" rx="12"/>
-  <rect x="0" y="0" width="5" height="200" fill="url(#stripe)" rx="2"/>
-  <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
-    <circle cx="1" cy="1" r="1" fill="#01696f" opacity="0.06"/>
-  </pattern>
-  <rect width="900" height="200" fill="url(#dots)" rx="12"/>
-  <circle cx="820" cy="100" r="55" fill="#01696f" opacity="0.08"/>
-  <circle cx="820" cy="100" r="40" fill="#01696f" opacity="0.10"/>
-  <text x="820" y="112" font-family="system-ui,sans-serif" font-size="36" text-anchor="middle" fill="#4f98a3" opacity="0.9">⬡</text>
-  <text x="48" y="90" font-family="system-ui,-apple-system,sans-serif" font-size="42" font-weight="800" fill="#f0f6fc" letter-spacing="-0.5">SamoTech</text>
-  <text x="48" y="125" font-family="system-ui,sans-serif" font-size="17" font-weight="400" fill="#8b949e">Building practical AI systems &amp; open-source tools</text>
-  <line x1="48" y1="175" x2="300" y2="175" stroke="#01696f" stroke-width="1.5" opacity="0.4"/>
-  <text x="48" y="193" font-family="system-ui,sans-serif" font-size="12" fill="#01696f" opacity="0.6" letter-spacing="1">SAMOTECH · github.com/SamoTech</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="Ossama Hashim, SamoTech, IT Manager and Open Source Developer in Cairo, Egypt">
+<defs><linearGradient id="bg"><stop stop-color="#07172e"/><stop offset="1" stop-color="#0b284c"/></linearGradient><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#6698de" opacity=".27"/></pattern></defs>
+<rect width="1000" height="260" rx="19" fill="url(#bg)"/><rect width="1000" height="260" rx="19" fill="url(#g)"/>
+<g fill="none" stroke="#427dc1" opacity=".5" transform="translate(783 130)"><circle r="87"/><circle r="115"/><circle r="147"/><ellipse rx="206" ry="64" transform="rotate(-34)"/></g>
+<g transform="translate(603 130)" stroke-width="3.4" stroke-linecap="round"><path d="M-26 0h422" stroke="#48b6dd" opacity=".28"/><path stroke="#5896ff" d="M0 -2v4"/><path stroke="#5896ff" d="M6 -3v6"/><path stroke="#5896ff" d="M12 -4v8"/><path stroke="#5896ff" d="M18 -3v6"/><path stroke="#5896ff" d="M24 -8v16"/><path stroke="#5896ff" d="M30 -10v20"/><path stroke="#5896ff" d="M36 -4v8"/><path stroke="#5896ff" d="M42 -12v24"/><path stroke="#5896ff" d="M48 -16v32"/><path stroke="#5896ff" d="M54 -5v10"/><path stroke="#5896ff" d="M60 -18v36"/><path stroke="#5896ff" d="M66 -25v50"/><path stroke="#5896ff" d="M72 -11v22"/><path stroke="#5896ff" d="M78 -28v56"/><path stroke="#5896ff" d="M84 -37v74"/><path stroke="#5896ff" d="M90 -18v36"/><path stroke="#5896ff" d="M96 -35v70"/><path stroke="#5896ff" d="M102 -46v92"/><path stroke="#5896ff" d="M108 -22v44"/><path stroke="#5896ff" d="M114 -37v74"/><path stroke="#5896ff" d="M120 -48v96"/><path stroke="#5896ff" d="M126 -20v40"/><path stroke="#57edd4" d="M132 -33v66"/><path stroke="#57edd4" d="M138 -49v98"/><path stroke="#57edd4" d="M144 -21v42"/><path stroke="#57edd4" d="M150 -34v68"/><path stroke="#57edd4" d="M156 -55v110"/><path stroke="#57edd4" d="M162 -29v58"/><path stroke="#57edd4" d="M168 -40v80"/><path stroke="#57edd4" d="M174 -64v128"/><path stroke="#57edd4" d="M180 -39v78"/><path stroke="#57edd4" d="M186 -44v88"/><path stroke="#57edd4" d="M192 -66v132"/><path stroke="#57edd4" d="M198 -40v80"/><path stroke="#57edd4" d="M204 -37v74"/><path stroke="#57edd4" d="M210 -59v118"/><path stroke="#57edd4" d="M216 -33v66"/><path stroke="#57edd4" d="M222 -27v54"/><path stroke="#57edd4" d="M228 -48v96"/><path stroke="#57edd4" d="M234 -28v56"/><path stroke="#57edd4" d="M240 -21v42"/><path stroke="#57edd4" d="M246 -44v88"/><path stroke="#57edd4" d="M252 -29v58"/><path stroke="#57edd4" d="M258 -21v42"/><path stroke="#57edd4" d="M264 -42v84"/><path stroke="#57edd4" d="M270 -30v60"/><path stroke="#57edd4" d="M276 -19v38"/><path stroke="#57edd4" d="M282 -35v70"/><path stroke="#57edd4" d="M288 -25v50"/><path stroke="#57edd4" d="M294 -14v28"/><path stroke="#57edd4" d="M300 -25v50"/><path stroke="#57edd4" d="M306 -17v34"/><path stroke="#57edd4" d="M312 -7v14"/><path stroke="#57edd4" d="M318 -14v28"/><path stroke="#57edd4" d="M324 -10v20"/><path stroke="#57edd4" d="M330 -4v8"/><path stroke="#57edd4" d="M336 -7v14"/><path stroke="#57edd4" d="M342 -5v10"/><path stroke="#57edd4" d="M348 -3v6"/><path stroke="#57edd4" d="M354 -3v6"/><path stroke="#57edd4" d="M360 -2v4"/></g>
+<g fill="#65f1d5"><circle cx="874" cy="60" r="5"/><circle cx="707" cy="217" r="4"/><rect x="44" y="48" width="32" height="4"/></g>
+<g font-family="Arial, sans-serif"><text x="90" y="57" fill="#65f1d5" font-size="19" font-weight="bold" letter-spacing="4">SAMOTECH</text><text x="40" y="139" font-size="66" font-weight="bold" letter-spacing="-2" fill="#fff">Ossama Hashim</text><text x="44" y="185" fill="#d6e6ff" font-size="25">IT Manager &amp; Open Source Developer</text><text x="45" y="222" fill="#92b8ec" font-size="17" letter-spacing="2">CAIRO, EGYPT</text></g></svg>
