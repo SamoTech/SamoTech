@@ -2,6 +2,12 @@ name: Sync GitHub Profile Data
 
 on:
   workflow_dispatch:
+    inputs:
+      pilot:
+        description: Test generated profile PR publishing for this run
+        required: false
+        type: boolean
+        default: false
   schedule:
     # Every day at 06:17 UTC
     - cron: '17 6 * * *'
@@ -11,11 +17,14 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write
   checks: read
   statuses: read
 
 jobs:
   sync:
+    if: github.ref == 'refs/heads/main'
+    timeout-minutes: 12
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -43,7 +52,7 @@ jobs:
           git add data/github.json docs/assets/activity-graph.svg index.html README.md
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "chore: sync portfolio from GitHub"
-          if [[ "${{ vars.GENERATED_PR_MODE == 'enabled' }}" == true ]]; then
+          if [[ "${{ vars.GENERATED_PR_MODE == 'enabled' || inputs.pilot == true }}" == true ]]; then
             set -euo pipefail
             base=main
             [[ "$base" == main || "$base" == develop ]] || exit 2
@@ -62,7 +71,7 @@ jobs:
               esac
               case "$file" in *.sh|*.py|*.yml|*.yaml|*.js|*.ts) exit 6 ;; esac
               mode=$(git ls-tree "$head" -- "$file" | cut -d' ' -f1)
-              [[ -z "$mode" || "$mode" == 100644 ]] || exit 7
+              [[ "$mode" == 100644 ]] || exit 7
             done < "$RUNNER_TEMP/generated-paths"
             git push origin "$head:refs/heads/$branch"
             pr=$(gh api "repos/$GITHUB_REPOSITORY/pulls" -f base="$base" -f head="$branch" -f title="Generated update from run $GITHUB_RUN_ID" -f body="Source $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .number)
@@ -71,6 +80,7 @@ jobs:
             # A mergeable PR alone does not prove that CI passed.
             # Never approve, bypass branch rules, or merge an untested revision.
             repo="repos/$GITHUB_REPOSITORY"
+            gh api -X POST "$repo/actions/workflows/verify-generated-profile.yml/dispatches" -f ref="$branch"
             for delay in 5 10 15 20 30 40 60 60; do
               sleep "$delay"
               current=$(gh api "$repo/pulls/$pr")
@@ -81,7 +91,7 @@ jobs:
               jq -e '.mergeable==true and .mergeable_state=="clean"' <<<"$current" >/dev/null || continue
               gh api "$repo/commits/$head/check-runs?per_page=100" | jq -e --arg h "$head" '
                 .total_count>0 and .total_count==(.check_runs|length) and
-                any(.check_runs[]; .app.slug=="github-actions") and
+                any(.check_runs[]; .app.slug=="github-actions" and .name=="Verify profile snapshot") and
                 all(.check_runs[]; .head_sha==$h and .status=="completed" and .conclusion=="success")
               ' >/dev/null || continue
               gh api "$repo/commits/$head/status?per_page=100" | jq -e --arg h "$head" '
