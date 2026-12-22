@@ -1,0 +1,35 @@
+name: Verify generated profile
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/verify-generated-profile.yml'
+      - '.github/workflows/sync-github-profile.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    name: Verify profile snapshot
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate profile, activity graph and rendered files
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, pathlib, xml.etree.ElementTree as ET
+          data=json.loads(pathlib.Path('data/github.json').read_text())
+          assert data['profile']['login']=='SamoTech' and data['repositories']
+          assert all(r['fullName'].startswith('SamoTech/') for r in data['repositories'])
+          svg=ET.parse('docs/assets/activity-graph.svg').getroot()
+          assert svg.tag.endswith('}svg')
+          assert not any(node.tag.endswith('}script') for node in svg.iter())
+          for name in ('README.md','index.html'):
+              s=pathlib.Path(name).read_text()
+              assert s.count('<!-- GITHUB-DYNAMIC:START -->')==s.count('<!-- GITHUB-DYNAMIC:END -->')==1
+          PY
+          node scripts/render-github-profile.mjs
+          git diff --exit-code -- README.md index.html
