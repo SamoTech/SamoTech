@@ -100,14 +100,14 @@ Sorted by last push, including automated updates.
 
 | Repository | Last push (UTC) | Language |
 |---|---|---|
-| [Enigma2-Universal-Panel](https://github.com/SamoTech/Enigma2-Universal-Panel) | 2026-12-22 | Shell |
-| [SamoQueue](https://github.com/SamoTech/SamoQueue) | 2026-12-22 | Python |
-| [mikrotik-blocker](https://github.com/SamoTech/mikrotik-blocker) | 2026-12-22 | JavaScript |
-| [Radio](https://github.com/SamoTech/Radio) | 2026-12-22 | HTML |
-| [NextDNS-Telegram-Bot](https://github.com/SamoTech/NextDNS-Telegram-Bot) | 2026-12-22 | JavaScript |
-| [ossama-hashim-portfolio](https://github.com/SamoTech/ossama-hashim-portfolio) | 2026-12-22 | TypeScript |
-| [samotech.github.io](https://github.com/SamoTech/samotech.github.io) | 2026-12-22 | HTML |
-| [agentforge](https://github.com/SamoTech/agentforge) | 2026-12-22 | Python |
+| [ReplyJet](https://github.com/SamoTech/ReplyJet) | 2026-12-22 | JavaScript |
+| [mikrotik-telegram-bot](https://github.com/SamoTech/mikrotik-telegram-bot) | 2026-12-22 | Python |
+| [ebay-store](https://github.com/SamoTech/ebay-store) | 2026-12-22 | TypeScript |
+| [EventPulseChat](https://github.com/SamoTech/EventPulseChat) | 2026-12-22 | JavaScript |
+| [mcp-atlas](https://github.com/SamoTech/mcp-atlas) | 2026-12-22 | TypeScript |
+| [memoryos](https://github.com/SamoTech/memoryos) | 2026-12-22 | Python |
+| [Farik](https://github.com/SamoTech/Farik) | 2026-12-22 | JavaScript |
+| [egypt-phone-prices](https://github.com/SamoTech/egypt-phone-prices) | 2026-12-22 | Python |
 
 [See all public repositories](https://github.com/SamoTech?tab=repositories)
 
