@@ -100,14 +100,14 @@ Sorted by last push, including automated updates.
 
 | Repository | Last push (UTC) | Language |
 |---|---|---|
-| [ReplyJet](https://github.com/SamoTech/ReplyJet) | 2026-12-22 | JavaScript |
-| [mikrotik-telegram-bot](https://github.com/SamoTech/mikrotik-telegram-bot) | 2026-12-22 | Python |
+| [Radio](https://github.com/SamoTech/Radio) | 2026-12-22 | HTML |
 | [ebay-store](https://github.com/SamoTech/ebay-store) | 2026-12-22 | TypeScript |
-| [EventPulseChat](https://github.com/SamoTech/EventPulseChat) | 2026-12-22 | JavaScript |
-| [mcp-atlas](https://github.com/SamoTech/mcp-atlas) | 2026-12-22 | TypeScript |
-| [memoryos](https://github.com/SamoTech/memoryos) | 2026-12-22 | Python |
-| [Farik](https://github.com/SamoTech/Farik) | 2026-12-22 | JavaScript |
-| [egypt-phone-prices](https://github.com/SamoTech/egypt-phone-prices) | 2026-12-22 | Python |
+| [notevo](https://github.com/SamoTech/notevo) | 2026-12-22 | TypeScript |
+| [auto-infra-doctor](https://github.com/SamoTech/auto-infra-doctor) | 2026-12-22 | HTML |
+| [samo-iptv-player](https://github.com/SamoTech/samo-iptv-player) | 2026-12-22 | Dart |
+| [Wazivo](https://github.com/SamoTech/Wazivo) | 2026-12-22 | TypeScript |
+| [RepoSource-Registry](https://github.com/SamoTech/RepoSource-Registry) | 2026-12-22 | Python |
+| [PolicyForge](https://github.com/SamoTech/PolicyForge) | 2026-12-22 | TypeScript |
 
 [See all public repositories](https://github.com/SamoTech?tab=repositories)
 
