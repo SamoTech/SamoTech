@@ -19,6 +19,15 @@ When my internet quota started disappearing, I wanted to see what my network was
 | [**Tasleem**](https://github.com/SamoTech/tasleem) | Move between AI tools with a project handoff in Markdown files you own. | [Try a handoff](https://github.com/SamoTech/tasleem#readme) |
 | [**DevLens**](https://github.com/SamoTech/devlens) | Check nine dimensions of repository health in GitHub Actions. | [View action](https://github.com/marketplace/actions/devlens-repo-health) |
 
+## Contribute to SamoTech
+
+SamoTech welcomes developers, testers, technical writers and accessibility reviewers who want to improve selected public projects. Members of [codehubbers](https://github.com/codehubbers) and the wider GitHub community are welcome.
+
+- **Start here:** [Join the contributor program and introduce yourself](https://github.com/SamoTech/SamoTech/issues/2).
+- **How to contribute:** Read [CONTRIBUTING.md](CONTRIBUTING.md), choose a scoped issue, work from a fork and submit a pull request.
+- **Review policy:** All contributions are reviewed before merging. Direct write access, production secrets and release credentials are not part of community onboarding.
+- **No Discord required:** Coordination, issue tracking and reviews happen on GitHub.
+
 ## What I'm working on
 
 - **Radio Atlas** · Keeping station sources current and making the player easier to use on phones.
