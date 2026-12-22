@@ -22,14 +22,14 @@ Refreshed daily from GitHub. Repositories are ordered by their latest push.
 
 | Repository | Last push (UTC) | Language |
 |---|---|---|
-| [Radio](https://github.com/SamoTech/Radio) | 2026-12-21 | HTML |
+| [NextDNS-Telegram-Bot](https://github.com/SamoTech/NextDNS-Telegram-Bot) | 2026-12-22 | — |
+| [Radio](https://github.com/SamoTech/Radio) | 2026-12-22 | HTML |
+| [ebay-store](https://github.com/SamoTech/ebay-store) | 2026-12-21 | TypeScript |
 | [ossama-hashim-portfolio](https://github.com/SamoTech/ossama-hashim-portfolio) | 2026-12-21 | TypeScript |
 | [skills-tree](https://github.com/SamoTech/skills-tree) | 2026-12-21 | Python |
 | [RepoSource-Registry](https://github.com/SamoTech/RepoSource-Registry) | 2026-12-21 | Python |
 | [tasleem](https://github.com/SamoTech/tasleem) | 2026-12-20 | Python |
-| [ebay-store](https://github.com/SamoTech/ebay-store) | 2026-12-15 | TypeScript |
 | [egypt-phone-prices](https://github.com/SamoTech/egypt-phone-prices) | 2026-12-08 | Python |
-| [notevo](https://github.com/SamoTech/notevo) | 2026-12-08 | TypeScript |
 
 [See all public repositories](https://github.com/SamoTech?tab=repositories)
 
