@@ -9,9 +9,11 @@ const profile = data.profile || {};
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const md = value => String(value ?? '').replace(/\|/g, '\\|').replace(/[\r\n]+/g, ' ').trim();
 const title = esc(profile.name || profile.login || 'SamoTech');
-const bio = esc(profile.bio || '');
+const bio = 'Ossama Hashim, IT Manager and open-source developer in Cairo. Explore networking, AI, Android and web projects from SamoTech.';
 const repoCount = repos.length;
-const featuredRepos = repos.slice(0, 20);
+const picks = ['Radio','skills-tree','mikrotik-blocker','NextDNS-Telegram-Bot','tasleem','devlens'];
+const featuredRepos = [...picks.map(name => repos.find(r => r.name === name)).filter(Boolean),
+  ...repos.filter(r => !picks.includes(r.name))].slice(0, 20);
 const years = Math.max(1, new Date().getUTCFullYear() - new Date(profile.createdAt || Date.now()).getUTCFullYear());
 
 const classify = r => {
@@ -52,7 +54,7 @@ const projects = `<section class="section" id="projects" aria-labelledby="projec
   <div class="wrap">
     <p class="sec-label">Projects</p>
     <h2 class="sec-title" id="projects-heading">Selected Projects</h2>
-    <p class="sec-desc">Top 20 repositories by last updated date, loaded directly from GitHub and refreshed automatically.</p>
+    <p class="sec-desc">Six featured projects followed by recent public work.</p>
     <div class="filter-bar" role="group" aria-label="Filter by category">
       <button class="filter-btn active" data-filter="all">All (${featuredRepos.length})</button>
       <button class="filter-btn" data-filter="ai">AI &amp; Agents</button>
@@ -73,7 +75,9 @@ const recentRepos = repos
 const readmeProjects = `${start}
 ## Recent repository activity
 
-Refreshed daily from GitHub. Repositories are ordered by their latest push.
+Updated ${new Date(data.generatedAt).toISOString().slice(0,10)} UTC · ${profile.publicRepos ?? repoCount} public repositories · ${profile.followers ?? 0} followers
+
+Sorted by last push, including automated updates.
 
 ${recentRepos.length ? [
   '| Repository | Last push (UTC) | Language |',
