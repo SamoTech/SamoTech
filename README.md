@@ -94,20 +94,20 @@ A station URL changes. A router update changes how a rule behaves. A new user ge
 <!-- GITHUB-DYNAMIC:START -->
 ## Recent repository activity
 
-Updated 2026-12-22 UTC · 49 public repositories · 285 followers
+Updated 2026-12-22 UTC · 49 public repositories · 288 followers
 
 Sorted by last push, including automated updates.
 
 | Repository | Last push (UTC) | Language |
 |---|---|---|
+| [Enigma2-Universal-Panel](https://github.com/SamoTech/Enigma2-Universal-Panel) | 2026-12-22 | Shell |
+| [SamoQueue](https://github.com/SamoTech/SamoQueue) | 2026-12-22 | Python |
+| [mikrotik-blocker](https://github.com/SamoTech/mikrotik-blocker) | 2026-12-22 | JavaScript |
+| [Radio](https://github.com/SamoTech/Radio) | 2026-12-22 | HTML |
+| [NextDNS-Telegram-Bot](https://github.com/SamoTech/NextDNS-Telegram-Bot) | 2026-12-22 | JavaScript |
+| [ossama-hashim-portfolio](https://github.com/SamoTech/ossama-hashim-portfolio) | 2026-12-22 | TypeScript |
 | [samotech.github.io](https://github.com/SamoTech/samotech.github.io) | 2026-12-22 | HTML |
 | [agentforge](https://github.com/SamoTech/agentforge) | 2026-12-22 | Python |
-| [ossama-hashim-portfolio](https://github.com/SamoTech/ossama-hashim-portfolio) | 2026-12-22 | TypeScript |
-| [CI-Detective](https://github.com/SamoTech/CI-Detective) | 2026-12-22 | Python |
-| [Enigma2-Universal-Panel](https://github.com/SamoTech/Enigma2-Universal-Panel) | 2026-12-22 | Shell |
-| [ReplyJet](https://github.com/SamoTech/ReplyJet) | 2026-12-22 | JavaScript |
-| [ai-agents-mega-repo](https://github.com/SamoTech/ai-agents-mega-repo) | 2026-12-22 | TypeScript |
-| [SamoQueue](https://github.com/SamoTech/SamoQueue) | 2026-12-22 | Python |
 
 [See all public repositories](https://github.com/SamoTech?tab=repositories)
 
