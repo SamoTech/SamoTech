@@ -85,20 +85,20 @@ A station URL changes. A router update changes how a rule behaves. A new user ge
 <!-- GITHUB-DYNAMIC:START -->
 ## Recent repository activity
 
-Updated 2026-12-22 UTC · 49 public repositories · 284 followers
+Updated 2026-12-22 UTC · 49 public repositories · 285 followers
 
 Sorted by last push, including automated updates.
 
 | Repository | Last push (UTC) | Language |
 |---|---|---|
-| [NextDNS-Telegram-Bot](https://github.com/SamoTech/NextDNS-Telegram-Bot) | 2026-12-22 | — |
-| [Radio](https://github.com/SamoTech/Radio) | 2026-12-22 | HTML |
-| [ebay-store](https://github.com/SamoTech/ebay-store) | 2026-12-21 | TypeScript |
-| [ossama-hashim-portfolio](https://github.com/SamoTech/ossama-hashim-portfolio) | 2026-12-21 | TypeScript |
-| [skills-tree](https://github.com/SamoTech/skills-tree) | 2026-12-21 | Python |
-| [RepoSource-Registry](https://github.com/SamoTech/RepoSource-Registry) | 2026-12-21 | Python |
-| [tasleem](https://github.com/SamoTech/tasleem) | 2026-12-20 | Python |
-| [egypt-phone-prices](https://github.com/SamoTech/egypt-phone-prices) | 2026-12-08 | Python |
+| [samotech.github.io](https://github.com/SamoTech/samotech.github.io) | 2026-12-22 | HTML |
+| [agentforge](https://github.com/SamoTech/agentforge) | 2026-12-22 | Python |
+| [ossama-hashim-portfolio](https://github.com/SamoTech/ossama-hashim-portfolio) | 2026-12-22 | TypeScript |
+| [CI-Detective](https://github.com/SamoTech/CI-Detective) | 2026-12-22 | Python |
+| [Enigma2-Universal-Panel](https://github.com/SamoTech/Enigma2-Universal-Panel) | 2026-12-22 | Shell |
+| [ReplyJet](https://github.com/SamoTech/ReplyJet) | 2026-12-22 | JavaScript |
+| [ai-agents-mega-repo](https://github.com/SamoTech/ai-agents-mega-repo) | 2026-12-22 | TypeScript |
+| [SamoQueue](https://github.com/SamoTech/SamoQueue) | 2026-12-22 | Python |
 
 [See all public repositories](https://github.com/SamoTech?tab=repositories)
 
