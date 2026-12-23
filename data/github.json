@@ -1,17 +1,39 @@
 {
-  "generatedAt": "2026-12-23T03:38:53.228Z",
+  "generatedAt": "2026-12-23T13:51:44.239Z",
   "profile": {
     "login": "SamoTech",
     "name": "Ossama Hashim",
     "bio": "IT Manager & Open Source Developer from Egypt. I build practical tools for networking, AI agents, automation, Android and the web.",
     "avatar": "https://avatars.githubusercontent.com/u/5285768?v=4",
     "htmlUrl": "https://github.com/SamoTech",
-    "followers": 288,
-    "following": 389,
+    "followers": 285,
+    "following": 387,
     "publicRepos": 49,
     "createdAt": "2013-08-22T10:20:56Z"
   },
   "repositories": [
+    {
+      "name": "PolicyForge",
+      "fullName": "SamoTech/PolicyForge",
+      "description": "🔥 The Ultimate Microsoft Group Policy Intelligence Platform — GPO, ADMX, Intune CSP, Registry mappings, PowerShell translations, and deployment templates for Windows environments.",
+      "url": "https://github.com/SamoTech/PolicyForge",
+      "homepage": "https://ms-gpo.vercel.app/",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "admx",
+        "gpo",
+        "group-policy",
+        "intune",
+        "powershell",
+        "sysadmin",
+        "windows-hardening",
+        "windows-security"
+      ],
+      "updatedAt": "2026-12-23T04:13:17Z",
+      "pushedAt": "2026-12-23T07:45:03Z"
+    },
     {
       "name": "NextDNS-Telegram-Bot",
       "fullName": "SamoTech/NextDNS-Telegram-Bot",
@@ -49,29 +71,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-12-19T04:18:37Z",
-      "pushedAt": "2026-12-22T20:56:17Z"
-    },
-    {
-      "name": "PolicyForge",
-      "fullName": "SamoTech/PolicyForge",
-      "description": "🔥 The Ultimate Microsoft Group Policy Intelligence Platform — GPO, ADMX, Intune CSP, Registry mappings, PowerShell translations, and deployment templates for Windows environments.",
-      "url": "https://github.com/SamoTech/PolicyForge",
-      "homepage": "https://policy-forge-wheat.vercel.app",
-      "language": "TypeScript",
-      "stars": 1,
-      "forks": 0,
-      "topics": [
-        "admx",
-        "gpo",
-        "group-policy",
-        "intune",
-        "powershell",
-        "sysadmin",
-        "windows-hardening",
-        "windows-security"
-      ],
-      "updatedAt": "2026-12-13T17:05:24Z",
-      "pushedAt": "2026-12-22T22:16:20Z"
+      "pushedAt": "2026-12-23T07:41:14Z"
     },
     {
       "name": "egypt-phone-prices",
@@ -84,7 +84,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-12-12T11:59:29Z",
-      "pushedAt": "2026-12-22T21:47:21Z"
+      "pushedAt": "2026-12-23T12:32:53Z"
     },
     {
       "name": "opsai",
@@ -144,7 +144,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-25T10:09:36Z",
-      "pushedAt": "2026-12-22T20:35:27Z"
+      "pushedAt": "2026-12-23T08:42:50Z"
     },
     {
       "name": "Radio",
@@ -168,7 +168,7 @@
         "sdr"
       ],
       "updatedAt": "2026-11-25T10:03:50Z",
-      "pushedAt": "2026-12-22T22:57:41Z"
+      "pushedAt": "2026-12-23T13:37:39Z"
     },
     {
       "name": "DRIXL",
@@ -214,7 +214,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-11T16:43:18Z",
-      "pushedAt": "2026-12-22T22:19:27Z"
+      "pushedAt": "2026-12-23T10:10:43Z"
     },
     {
       "name": "SamoTech",
@@ -227,7 +227,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T16:23:41Z",
-      "pushedAt": "2026-12-22T22:30:31Z"
+      "pushedAt": "2026-12-23T03:39:17Z"
     },
     {
       "name": "RepoSource-Registry",
@@ -240,7 +240,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T10:13:57Z",
-      "pushedAt": "2026-12-22T22:18:11Z"
+      "pushedAt": "2026-12-23T04:22:41Z"
     },
     {
       "name": "samotech.github.io",
@@ -293,7 +293,7 @@
         "xtreamcode"
       ],
       "updatedAt": "2026-10-27T16:31:03Z",
-      "pushedAt": "2026-12-22T21:43:12Z"
+      "pushedAt": "2026-12-23T08:27:20Z"
     },
     {
       "name": "E2ScreenRecorder",
@@ -364,7 +364,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-08-25T17:28:51Z",
-      "pushedAt": "2026-12-22T22:18:49Z"
+      "pushedAt": "2026-12-23T04:34:29Z"
     },
     {
       "name": "memoryos",
@@ -377,7 +377,7 @@
       "forks": 1,
       "topics": [],
       "updatedAt": "2026-08-02T02:24:40Z",
-      "pushedAt": "2026-12-22T21:44:01Z"
+      "pushedAt": "2026-12-23T08:27:35Z"
     },
     {
       "name": "Farik",
@@ -413,7 +413,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-06-10T15:54:14Z",
-      "pushedAt": "2026-12-22T22:18:23Z"
+      "pushedAt": "2026-12-23T10:10:57Z"
     },
     {
       "name": "ai-model-router",
@@ -441,7 +441,7 @@
         "ai-agents-llm-orchestration-docker-devops-arabic"
       ],
       "updatedAt": "2026-06-10T15:20:10Z",
-      "pushedAt": "2026-12-22T21:43:58Z"
+      "pushedAt": "2026-12-23T08:31:36Z"
     },
     {
       "name": "auto-infra-doctor",
@@ -454,7 +454,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-06-03T21:05:39Z",
-      "pushedAt": "2026-12-22T22:18:55Z"
+      "pushedAt": "2026-12-23T10:10:49Z"
     },
     {
       "name": "ai-agents-mega-repo",
@@ -467,7 +467,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-04-26T14:19:52Z",
-      "pushedAt": "2026-12-22T21:48:20Z"
+      "pushedAt": "2026-12-23T08:32:22Z"
     },
     {
       "name": "ReplyJet",
@@ -532,7 +532,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-04-14T15:46:56Z",
-      "pushedAt": "2026-12-22T21:47:19Z"
+      "pushedAt": "2026-12-23T08:33:27Z"
     },
     {
       "name": "hephaestus-live-agent",
@@ -599,7 +599,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-04-14T15:21:25Z",
-      "pushedAt": "2026-12-22T21:41:15Z"
+      "pushedAt": "2026-12-23T08:43:55Z"
     },
     {
       "name": "mcp-atlas",
@@ -612,7 +612,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-04-14T15:20:27Z",
-      "pushedAt": "2026-12-22T21:45:45Z"
+      "pushedAt": "2026-12-23T10:11:05Z"
     },
     {
       "name": "notevo",
@@ -625,7 +625,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-04-14T15:00:18Z",
-      "pushedAt": "2026-12-22T22:19:23Z"
+      "pushedAt": "2026-12-23T04:37:04Z"
     }
   ]
 }
