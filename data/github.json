@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T13:51:44.239Z",
+  "generatedAt": "2026-12-24T13:55:31.261Z",
   "profile": {
     "login": "SamoTech",
     "name": "Ossama Hashim",
     "bio": "IT Manager & Open Source Developer from Egypt. I build practical tools for networking, AI agents, automation, Android and the web.",
     "avatar": "https://avatars.githubusercontent.com/u/5285768?v=4",
     "htmlUrl": "https://github.com/SamoTech",
-    "followers": 285,
-    "following": 387,
+    "followers": 284,
+    "following": 386,
     "publicRepos": 49,
     "createdAt": "2013-08-22T10:20:56Z"
   },
@@ -19,7 +19,7 @@
       "url": "https://github.com/SamoTech/PolicyForge",
       "homepage": "https://ms-gpo.vercel.app/",
       "language": "TypeScript",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "topics": [
         "admx",
@@ -31,8 +31,8 @@
         "windows-hardening",
         "windows-security"
       ],
-      "updatedAt": "2026-12-23T04:13:17Z",
-      "pushedAt": "2026-12-23T07:45:03Z"
+      "updatedAt": "2026-12-23T18:46:19Z",
+      "pushedAt": "2026-12-24T07:15:01Z"
     },
     {
       "name": "NextDNS-Telegram-Bot",
@@ -168,7 +168,7 @@
         "sdr"
       ],
       "updatedAt": "2026-11-25T10:03:50Z",
-      "pushedAt": "2026-12-23T13:37:39Z"
+      "pushedAt": "2026-12-24T13:43:20Z"
     },
     {
       "name": "DRIXL",
@@ -227,7 +227,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T16:23:41Z",
-      "pushedAt": "2026-12-23T03:39:17Z"
+      "pushedAt": "2026-12-23T13:52:10Z"
     },
     {
       "name": "RepoSource-Registry",
