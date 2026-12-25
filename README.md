@@ -94,14 +94,14 @@ A station URL changes. A router update changes how a rule behaves. A new user ge
 <!-- GITHUB-DYNAMIC:START -->
 ## Recent repository activity
 
-Updated 2026-12-24 UTC · 49 public repositories · 284 followers
+Updated 2026-12-25 UTC · 49 public repositories · 285 followers
 
 Sorted by last push, including automated updates.
 
 | Repository | Last push (UTC) | Language |
 |---|---|---|
-| [Radio](https://github.com/SamoTech/Radio) | 2026-12-24 | HTML |
-| [PolicyForge](https://github.com/SamoTech/PolicyForge) | 2026-12-24 | TypeScript |
+| [Radio](https://github.com/SamoTech/Radio) | 2026-12-25 | HTML |
+| [PolicyForge](https://github.com/SamoTech/PolicyForge) | 2026-12-25 | TypeScript |
 | [egypt-phone-prices](https://github.com/SamoTech/egypt-phone-prices) | 2026-12-23 | Python |
 | [mcp-atlas](https://github.com/SamoTech/mcp-atlas) | 2026-12-23 | TypeScript |
 | [Wazivo](https://github.com/SamoTech/Wazivo) | 2026-12-23 | TypeScript |
