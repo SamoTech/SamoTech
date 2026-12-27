@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:07:17.734Z",
+  "generatedAt": "2026-12-27T13:20:42.315Z",
   "profile": {
     "login": "SamoTech",
     "name": "Ossama Hashim",
@@ -19,7 +19,7 @@
       "url": "https://github.com/SamoTech/PolicyForge",
       "homepage": "https://ms-gpo.vercel.app/",
       "language": "TypeScript",
-      "stars": 10,
+      "stars": 11,
       "forks": 1,
       "topics": [
         "admx",
@@ -31,7 +31,7 @@
         "windows-hardening",
         "windows-security"
       ],
-      "updatedAt": "2026-12-25T08:46:15Z",
+      "updatedAt": "2026-12-27T10:30:23Z",
       "pushedAt": "2026-12-26T10:43:44Z"
     },
     {
@@ -168,7 +168,7 @@
         "sdr"
       ],
       "updatedAt": "2026-11-25T10:03:50Z",
-      "pushedAt": "2026-12-26T12:53:03Z"
+      "pushedAt": "2026-12-27T13:03:09Z"
     },
     {
       "name": "DRIXL",
@@ -227,7 +227,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T16:23:41Z",
-      "pushedAt": "2026-12-25T13:51:31Z"
+      "pushedAt": "2026-12-26T13:07:40Z"
     },
     {
       "name": "RepoSource-Registry",
@@ -240,7 +240,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T10:13:57Z",
-      "pushedAt": "2026-12-26T10:43:30Z"
+      "pushedAt": "2026-12-27T07:40:26Z"
     },
     {
       "name": "samotech.github.io",
@@ -413,7 +413,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-06-10T15:54:14Z",
-      "pushedAt": "2026-12-23T10:10:57Z"
+      "pushedAt": "2026-12-27T07:38:41Z"
     },
     {
       "name": "ai-model-router",
@@ -519,7 +519,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-04-14T15:47:51Z",
-      "pushedAt": "2026-12-22T21:47:13Z"
+      "pushedAt": "2026-12-27T07:41:50Z"
     },
     {
       "name": "mikrotik-telegram-bot",
@@ -599,7 +599,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-04-14T15:21:25Z",
-      "pushedAt": "2026-12-23T08:43:55Z"
+      "pushedAt": "2026-12-27T07:43:43Z"
     },
     {
       "name": "mcp-atlas",
