@@ -1,17 +1,30 @@
 {
-  "generatedAt": "2026-12-27T13:20:42.315Z",
+  "generatedAt": "2026-12-28T16:42:55.655Z",
   "profile": {
     "login": "SamoTech",
     "name": "Ossama Hashim",
     "bio": "IT Manager & Open Source Developer from Egypt. I build practical tools for networking, AI agents, automation, Android and the web.",
     "avatar": "https://avatars.githubusercontent.com/u/5285768?v=4",
     "htmlUrl": "https://github.com/SamoTech",
-    "followers": 285,
+    "followers": 284,
     "following": 386,
     "publicRepos": 49,
     "createdAt": "2013-08-22T10:20:56Z"
   },
   "repositories": [
+    {
+      "name": "RepoSource-Registry",
+      "fullName": "SamoTech/RepoSource-Registry",
+      "description": "RepoSource Registry — an automated, open dataset of notable GitHub repositories, continuously collected, normalized, categorized, and published for developers, researchers, AI agents, and other data consumers.",
+      "url": "https://github.com/SamoTech/RepoSource-Registry",
+      "homepage": "https://repo-source-registry.vercel.app",
+      "language": "Python",
+      "stars": 2,
+      "forks": 0,
+      "topics": [],
+      "updatedAt": "2026-12-28T10:22:27Z",
+      "pushedAt": "2026-12-28T10:15:18Z"
+    },
     {
       "name": "PolicyForge",
       "fullName": "SamoTech/PolicyForge",
@@ -110,7 +123,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-12-01T12:02:47Z",
-      "pushedAt": "2026-12-22T20:36:31Z"
+      "pushedAt": "2026-12-28T16:05:02Z"
     },
     {
       "name": "skills-tree",
@@ -131,7 +144,7 @@
         "skills"
       ],
       "updatedAt": "2026-11-30T06:40:49Z",
-      "pushedAt": "2026-12-22T19:54:54Z"
+      "pushedAt": "2026-12-28T13:52:11Z"
     },
     {
       "name": "DownloadManagerApp",
@@ -168,7 +181,7 @@
         "sdr"
       ],
       "updatedAt": "2026-11-25T10:03:50Z",
-      "pushedAt": "2026-12-27T13:03:09Z"
+      "pushedAt": "2026-12-28T16:24:44Z"
     },
     {
       "name": "DRIXL",
@@ -227,20 +240,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T16:23:41Z",
-      "pushedAt": "2026-12-26T13:07:40Z"
-    },
-    {
-      "name": "RepoSource-Registry",
-      "fullName": "SamoTech/RepoSource-Registry",
-      "description": "RepoSource Registry — an automated, open dataset of notable GitHub repositories, continuously collected, normalized, categorized, and published for developers, researchers, AI agents, and other data consumers.",
-      "url": "https://github.com/SamoTech/RepoSource-Registry",
-      "homepage": "https://repo-source-registry.vercel.app",
-      "language": "Python",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "updatedAt": "2026-11-09T10:13:57Z",
-      "pushedAt": "2026-12-27T07:40:26Z"
+      "pushedAt": "2026-12-27T13:21:08Z"
     },
     {
       "name": "samotech.github.io",
