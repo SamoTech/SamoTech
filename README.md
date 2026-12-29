@@ -116,3 +116,6 @@ Sorted by last push, including automated updates.
 [![GitHub activity graph](docs/assets/activity-graph.svg)](https://github.com/SamoTech)
 
 </details>
+
+- [The Claude Skills Playbook](https://github.com/SamoTech/claude-skills-playbook) — 60 free no-code Claude Skills from The Claude Skills Playbook.
+
