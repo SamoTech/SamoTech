@@ -1,17 +1,30 @@
 {
-  "generatedAt": "2026-12-28T16:42:55.655Z",
+  "generatedAt": "2026-12-29T13:26:13.146Z",
   "profile": {
     "login": "SamoTech",
     "name": "Ossama Hashim",
     "bio": "IT Manager & Open Source Developer from Egypt. I build practical tools for networking, AI agents, automation, Android and the web.",
     "avatar": "https://avatars.githubusercontent.com/u/5285768?v=4",
     "htmlUrl": "https://github.com/SamoTech",
-    "followers": 284,
+    "followers": 283,
     "following": 386,
-    "publicRepos": 49,
+    "publicRepos": 50,
     "createdAt": "2013-08-22T10:20:56Z"
   },
   "repositories": [
+    {
+      "name": "claude-skills-playbook",
+      "fullName": "SamoTech/claude-skills-playbook",
+      "description": "Official 60 copy-ready, no-code Claude Skills (SKILL.md + fixtures + ready-to-upload ZIPs) from The Claude Skills Playbook by Ossama Hashim.",
+      "url": "https://github.com/SamoTech/claude-skills-playbook",
+      "homepage": "https://ossama-hashim.web.app/links",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "updatedAt": "2026-12-29T10:37:51Z",
+      "pushedAt": "2026-12-29T10:39:26Z"
+    },
     {
       "name": "RepoSource-Registry",
       "fullName": "SamoTech/RepoSource-Registry",
@@ -23,7 +36,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-12-28T10:22:27Z",
-      "pushedAt": "2026-12-28T10:15:18Z"
+      "pushedAt": "2026-12-28T17:16:50Z"
     },
     {
       "name": "PolicyForge",
@@ -45,7 +58,7 @@
         "windows-security"
       ],
       "updatedAt": "2026-12-27T10:30:23Z",
-      "pushedAt": "2026-12-26T10:43:44Z"
+      "pushedAt": "2026-12-29T08:14:38Z"
     },
     {
       "name": "NextDNS-Telegram-Bot",
@@ -84,7 +97,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-12-19T04:18:37Z",
-      "pushedAt": "2026-12-23T07:41:14Z"
+      "pushedAt": "2026-12-29T02:14:37Z"
     },
     {
       "name": "egypt-phone-prices",
@@ -123,7 +136,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-12-01T12:02:47Z",
-      "pushedAt": "2026-12-28T16:05:02Z"
+      "pushedAt": "2026-12-29T10:45:30Z"
     },
     {
       "name": "skills-tree",
@@ -144,7 +157,7 @@
         "skills"
       ],
       "updatedAt": "2026-11-30T06:40:49Z",
-      "pushedAt": "2026-12-28T13:52:11Z"
+      "pushedAt": "2026-12-28T17:39:12Z"
     },
     {
       "name": "DownloadManagerApp",
@@ -181,7 +194,7 @@
         "sdr"
       ],
       "updatedAt": "2026-11-25T10:03:50Z",
-      "pushedAt": "2026-12-28T16:24:44Z"
+      "pushedAt": "2026-12-29T09:40:50Z"
     },
     {
       "name": "DRIXL",
@@ -227,7 +240,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-11T16:43:18Z",
-      "pushedAt": "2026-12-23T10:10:43Z"
+      "pushedAt": "2026-12-28T18:17:40Z"
     },
     {
       "name": "SamoTech",
@@ -240,7 +253,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T16:23:41Z",
-      "pushedAt": "2026-12-27T13:21:08Z"
+      "pushedAt": "2026-12-29T13:25:55Z"
     },
     {
       "name": "samotech.github.io",
