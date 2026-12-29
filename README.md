@@ -94,20 +94,20 @@ A station URL changes. A router update changes how a rule behaves. A new user ge
 <!-- GITHUB-DYNAMIC:START -->
 ## Recent repository activity
 
-Updated 2026-12-28 UTC · 49 public repositories · 284 followers
+Updated 2026-12-29 UTC · 50 public repositories · 283 followers
 
 Sorted by last push, including automated updates.
 
 | Repository | Last push (UTC) | Language |
 |---|---|---|
-| [Radio](https://github.com/SamoTech/Radio) | 2026-12-28 | HTML |
-| [ossama-hashim-portfolio](https://github.com/SamoTech/ossama-hashim-portfolio) | 2026-12-28 | TypeScript |
+| [ossama-hashim-portfolio](https://github.com/SamoTech/ossama-hashim-portfolio) | 2026-12-29 | TypeScript |
+| [claude-skills-playbook](https://github.com/SamoTech/claude-skills-playbook) | 2026-12-29 | Python |
+| [Radio](https://github.com/SamoTech/Radio) | 2026-12-29 | HTML |
+| [PolicyForge](https://github.com/SamoTech/PolicyForge) | 2026-12-29 | TypeScript |
+| [mikrotik-blocker](https://github.com/SamoTech/mikrotik-blocker) | 2026-12-29 | JavaScript |
+| [ebay-store](https://github.com/SamoTech/ebay-store) | 2026-12-28 | TypeScript |
 | [skills-tree](https://github.com/SamoTech/skills-tree) | 2026-12-28 | Python |
 | [RepoSource-Registry](https://github.com/SamoTech/RepoSource-Registry) | 2026-12-28 | Python |
-| [agentforge](https://github.com/SamoTech/agentforge) | 2026-12-27 | Python |
-| [DataCenterAIOps](https://github.com/SamoTech/DataCenterAIOps) | 2026-12-27 | TypeScript |
-| [Wazivo](https://github.com/SamoTech/Wazivo) | 2026-12-27 | TypeScript |
-| [PolicyForge](https://github.com/SamoTech/PolicyForge) | 2026-12-26 | TypeScript |
 
 [See all public repositories](https://github.com/SamoTech?tab=repositories)
 
