@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T15:03:01.105Z",
+  "generatedAt": "2026-12-30T11:34:46.717Z",
   "profile": {
     "login": "SamoTech",
     "name": "Ossama Hashim",
     "bio": "IT Manager & Open Source Developer from Egypt. I build practical tools for networking, AI agents, automation, Android and the web.",
     "avatar": "https://avatars.githubusercontent.com/u/5285768?v=4",
     "htmlUrl": "https://github.com/SamoTech",
-    "followers": 283,
+    "followers": 284,
     "following": 386,
     "publicRepos": 50,
     "createdAt": "2013-08-22T10:20:56Z"
@@ -15,15 +15,61 @@
     {
       "name": "claude-skills-playbook",
       "fullName": "SamoTech/claude-skills-playbook",
-      "description": "Official 60 copy-ready, no-code Claude Skills (SKILL.md + fixtures + ready-to-upload ZIPs) from The Claude Skills Playbook by Ossama Hashim.",
+      "description": "Official 60 ready-to-install SKILL.md packages (ZIPs + test fixtures + validator) for Claude Skills for Small Business by Ossama Hashim.",
       "url": "https://github.com/SamoTech/claude-skills-playbook",
-      "homepage": "https://ossama-hashim.web.app/links",
+      "homepage": "https://ossama-hashim.cv/books/claude-skills-for-small-business/",
       "language": "Python",
       "stars": 0,
       "forks": 0,
+      "topics": [
+        "agent-skills",
+        "ai-workflows",
+        "anthropic",
+        "business-automation",
+        "claude",
+        "claude-skills",
+        "no-code",
+        "productivity",
+        "skill-md",
+        "small-business"
+      ],
+      "updatedAt": "2026-12-30T10:37:30Z",
+      "pushedAt": "2026-12-30T10:25:40Z"
+    },
+    {
+      "name": "ossama-hashim-portfolio",
+      "fullName": "SamoTech/ossama-hashim-portfolio",
+      "description": "Ossama Hashim Portfolio",
+      "url": "https://github.com/SamoTech/ossama-hashim-portfolio",
+      "homepage": null,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
       "topics": [],
-      "updatedAt": "2026-12-29T10:37:51Z",
-      "pushedAt": "2026-12-29T13:27:09Z"
+      "updatedAt": "2026-12-30T10:07:13Z",
+      "pushedAt": "2026-12-30T11:22:30Z"
+    },
+    {
+      "name": "PolicyForge",
+      "fullName": "SamoTech/PolicyForge",
+      "description": "🔥 The Ultimate Microsoft Group Policy Intelligence Platform — GPO, ADMX, Intune CSP, Registry mappings, PowerShell translations, and deployment templates for Windows environments.",
+      "url": "https://github.com/SamoTech/PolicyForge",
+      "homepage": "https://ms-gpo.vercel.app/",
+      "language": "TypeScript",
+      "stars": 10,
+      "forks": 1,
+      "topics": [
+        "admx",
+        "gpo",
+        "group-policy",
+        "intune",
+        "powershell",
+        "sysadmin",
+        "windows-hardening",
+        "windows-security"
+      ],
+      "updatedAt": "2026-12-30T10:01:34Z",
+      "pushedAt": "2026-12-30T11:07:11Z"
     },
     {
       "name": "RepoSource-Registry",
@@ -36,29 +82,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-12-28T10:22:27Z",
-      "pushedAt": "2026-12-28T17:16:50Z"
-    },
-    {
-      "name": "PolicyForge",
-      "fullName": "SamoTech/PolicyForge",
-      "description": "🔥 The Ultimate Microsoft Group Policy Intelligence Platform — GPO, ADMX, Intune CSP, Registry mappings, PowerShell translations, and deployment templates for Windows environments.",
-      "url": "https://github.com/SamoTech/PolicyForge",
-      "homepage": "https://ms-gpo.vercel.app/",
-      "language": "TypeScript",
-      "stars": 11,
-      "forks": 1,
-      "topics": [
-        "admx",
-        "gpo",
-        "group-policy",
-        "intune",
-        "powershell",
-        "sysadmin",
-        "windows-hardening",
-        "windows-security"
-      ],
-      "updatedAt": "2026-12-27T10:30:23Z",
-      "pushedAt": "2026-12-29T08:14:38Z"
+      "pushedAt": "2026-12-30T11:07:01Z"
     },
     {
       "name": "NextDNS-Telegram-Bot",
@@ -126,19 +150,6 @@
       "pushedAt": "2026-12-22T21:11:18Z"
     },
     {
-      "name": "ossama-hashim-portfolio",
-      "fullName": "SamoTech/ossama-hashim-portfolio",
-      "description": "Ossama Hashim Portfolio",
-      "url": "https://github.com/SamoTech/ossama-hashim-portfolio",
-      "homepage": null,
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "updatedAt": "2026-12-01T12:02:47Z",
-      "pushedAt": "2026-12-29T10:45:30Z"
-    },
-    {
       "name": "skills-tree",
       "fullName": "SamoTech/skills-tree",
       "description": "The universal, platform-agnostic skills and capability registry for AI agents — mapping capabilities, skills, implementations, dependencies, evidence, and platform adapters across agent ecosystems.",
@@ -194,7 +205,7 @@
         "sdr"
       ],
       "updatedAt": "2026-11-25T10:03:50Z",
-      "pushedAt": "2026-12-29T14:56:29Z"
+      "pushedAt": "2026-12-30T11:07:45Z"
     },
     {
       "name": "DRIXL",
@@ -253,7 +264,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T16:23:41Z",
-      "pushedAt": "2026-12-29T13:26:39Z"
+      "pushedAt": "2026-12-30T11:34:23Z"
     },
     {
       "name": "samotech.github.io",
