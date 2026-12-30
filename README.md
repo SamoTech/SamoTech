@@ -1,6 +1,6 @@
 <img src="docs/assets/banner.svg" width="100%" alt="Ossama Hashim | SamoTech • IT Manager and Open Source Developer • Cairo, Egypt">
 
-[Portfolio](https://samotech.github.io/) · [Sponsor my work](https://github.com/sponsors/SamoTech) · [LinkedIn](https://www.linkedin.com/in/ossamahashim/) · [العربية](README.ar.md)
+[Portfolio](https://ossama-hashim.cv/) · [60 Free Claude Skills](https://ossama-hashim.cv/books/claude-skills-for-small-business/) · [Sponsor my work](https://github.com/sponsors/SamoTech) · [LinkedIn](https://www.linkedin.com/in/ossamahashim/) · [العربية](README.ar.md)
 
 # Hi, I'm Ossama Hashim
 
@@ -12,7 +12,7 @@ When my internet quota started disappearing, I wanted to see what my network was
 
 | Project | What you can do | Start here |
 | --- | --- | --- |
-| [**Radio Atlas**](https://github.com/SamoTech/Radio) | Explore internet radio and tune live SDR receivers in English or Arabic. | [Listen](https://samotech.github.io/Radio/) |
+| [**Radio Atlas**](https://github.com/SamoTech/Radio) | Explore internet radio and tune live SDR receivers in English or Arabic. | [Listen](https://ossama-hashim.cv/tools/radio/) |
 | [**Skills Tree**](https://github.com/SamoTech/skills-tree) | Find reusable AI skills and check their dependencies before you install them. | [Browse skills](https://samotech.github.io/skills-tree/) |
 | [**MikroTik Configuration Manager**](https://github.com/SamoTech/mikrotik-blocker) | Inspect a RouterOS configuration and review firewall rules before applying them. | [Open Firewall Doctor](https://mikrotik-blocker.vercel.app/doctor) |
 | [**NextDNS Telegram Bot**](https://github.com/SamoTech/NextDNS-Telegram-Bot) | Review DNS queries and manage multiple profiles in a private Telegram chat. | [Deploy your bot](https://github.com/SamoTech/NextDNS-Telegram-Bot#quick-deploy-with-cloudflare) |
@@ -80,13 +80,13 @@ SamoTech welcomes developers, testers, technical writers and accessibility revie
 
 ### Apps, books and publishing
 
-[Mandala Art on Google Play](https://play.google.com/store/apps/details?id=com.samotech.mandalaart) · [KDP Academy](https://kdp-cover-fixer.pages.dev/) · [PriceHub Egypt](https://pricehub-eg.web.app/) · [My books and free samples](https://ossama-hashim.web.app/links/)
+[Claude Skills for Small Business (60 Free SKILL.md Packages)](https://ossama-hashim.cv/books/claude-skills-for-small-business/) · [Mandala Art on Google Play](https://play.google.com/store/apps/details?id=com.samotech.mandalaart) · [KDP Academy](https://ossama-hashim.cv/tools/kdp-cover-fixer/) · [PriceHub Egypt](https://ossama-hashim.cv/apps/pricehub/) · [My books and free samples](https://ossama-hashim.cv/links/)
 
 ## Support the maintenance work
 
 A station URL changes. A router update changes how a rule behaves. A new user gets stuck during setup. Sponsorship gives me time to reproduce those problems, write regression tests and keep the English and Arabic guides useful.
 
-[**Sponsor SamoTech on GitHub**](https://github.com/sponsors/SamoTech) · [What your support funds](https://samotech.github.io/#sponsor)
+[**Sponsor SamoTech on GitHub**](https://github.com/sponsors/SamoTech) · [What your support funds](https://ossama-hashim.cv/#contact)
 
 <details>
 <summary><b>Recent pushes and contribution graph</b></summary>
@@ -117,5 +117,5 @@ Sorted by last push, including automated updates.
 
 </details>
 
-- [The Claude Skills Playbook](https://github.com/SamoTech/claude-skills-playbook) — 60 free no-code Claude Skills from The Claude Skills Playbook.
+- [**Claude Skills for Small Business**](https://ossama-hashim.cv/books/claude-skills-for-small-business/) — 60 ready-to-install SKILL.md packages with worked examples, failure repairs, and 90-second QA checklists ([Free Companion Repo](https://github.com/SamoTech/claude-skills-playbook) · [Kindle $4.99](https://www.amazon.com/dp/B0HY6LR1L5) · [Paperback $16.99](https://www.amazon.com/dp/B0HY6RGRTZ)).
 
