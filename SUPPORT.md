@@ -2,7 +2,7 @@
 
 I’m Ossama Hashim, an IT manager and open-source developer in Cairo, Egypt. I started the [NextDNS Telegram Bot](https://github.com/SamoTech/NextDNS-Telegram-Bot) because I wanted to review network activity from my phone. Today anyone can deploy their own copy and keep control of their credentials.
 
-[**Sponsor my work on GitHub**](https://github.com/sponsors/SamoTech) · [Explore the portfolio](https://samotech.github.io/)
+[**Sponsor my work on GitHub**](https://github.com/sponsors/SamoTech) · [Explore the portfolio](https://ossama-hashim.cv/)
 
 ## Where the time goes
 
