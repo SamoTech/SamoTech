@@ -36,10 +36,15 @@ SamoTech welcomes developers, testers, technical writers and accessibility revie
 
 ## Contributions beyond my repositories
 
-- **OrbitOS** · Added a [keyboard-accessible snap layout picker](https://github.com/codehubbers/OrbitOS/pull/247), [window search and restore](https://github.com/codehubbers/OrbitOS/pull/252) and [Notification Center with Do Not Disturb](https://github.com/codehubbers/OrbitOS/pull/221).
-- **Cloudstream** · Fixed [audio compressor settings after player creation](https://github.com/recloudstream/cloudstream/pull/3241) and [Android storage access for incompatible providers](https://github.com/recloudstream/cloudstream/pull/3252).
+As of 2026-12-31, GitHub records **20 merged external pull requests**: 18 in OrbitOS and 2 in Cloudstream. These are upstream contributions, separate from my own projects.
 
-[Browse my merged contributions to other projects](https://github.com/pulls?q=is%3Apr+author%3ASamoTech+is%3Amerged+-user%3ASamoTech)
+| Upstream project | Selected merged work |
+| --- | --- |
+| [OrbitOS](https://github.com/codehubbers/OrbitOS) | [Keyboard-accessible snap layouts](https://github.com/codehubbers/OrbitOS/pull/247), [window search and restore](https://github.com/codehubbers/OrbitOS/pull/252), [account-scoped saved arrangements](https://github.com/codehubbers/OrbitOS/pull/253), [grouped window tab search](https://github.com/codehubbers/OrbitOS/pull/276) |
+| OrbitOS — reliability and accessibility | [Notification Center and Do Not Disturb](https://github.com/codehubbers/OrbitOS/pull/221), [notification focus accessibility](https://github.com/codehubbers/OrbitOS/pull/266), [end-to-end arrangement restoration test](https://github.com/codehubbers/OrbitOS/pull/268) |
+| [Cloudstream](https://github.com/recloudstream/cloudstream) | [Audio compressor settings restoration](https://github.com/recloudstream/cloudstream/pull/3241), [Android storage provider compatibility](https://github.com/recloudstream/cloudstream/pull/3252) |
+
+[All merged external PRs](https://github.com/pulls?q=is%3Apr+author%3ASamoTech+is%3Amerged+-user%3ASamoTech) · [Open external PRs](https://github.com/pulls?q=is%3Apr+author%3ASamoTech+is%3Aopen+-user%3ASamoTech)
 
 ## More of my work
 
