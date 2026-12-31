@@ -17,7 +17,15 @@
 
 ## مساهماتي في مشاريع تانية
 
-طوّرت [البحث عن النوافذ واسترجاعها](https://github.com/codehubbers/OrbitOS/pull/252) و[مركز الإشعارات](https://github.com/codehubbers/OrbitOS/pull/221) في OrbitOS، وساهمت في إصلاح [إعدادات الصوت](https://github.com/recloudstream/cloudstream/pull/3241) و[الوصول لملفات أندرويد](https://github.com/recloudstream/cloudstream/pull/3252) في Cloudstream.
+حتى 31 ديسمبر 2026، تم دمج **20 طلب مساهمة خارجي**: 18 في OrbitOS و2 في Cloudstream.
+
+| المشروع | أبرز المساهمات المدمجة |
+| --- | --- |
+| [OrbitOS](https://github.com/codehubbers/OrbitOS) | [ترتيب النوافذ بلوحة المفاتيح](https://github.com/codehubbers/OrbitOS/pull/247)، [البحث عن النوافذ](https://github.com/codehubbers/OrbitOS/pull/252)، [حفظ ترتيب النوافذ لكل حساب](https://github.com/codehubbers/OrbitOS/pull/253)، [البحث في تبويبات النوافذ](https://github.com/codehubbers/OrbitOS/pull/276) |
+| OrbitOS — الجودة وإمكانية الوصول | [مركز الإشعارات](https://github.com/codehubbers/OrbitOS/pull/221)، [تحسين مؤشر التركيز](https://github.com/codehubbers/OrbitOS/pull/266)، [اختبار استعادة ترتيب النوافذ](https://github.com/codehubbers/OrbitOS/pull/268) |
+| [Cloudstream](https://github.com/recloudstream/cloudstream) | [استعادة إعدادات ضغط الصوت](https://github.com/recloudstream/cloudstream/pull/3241)، [توافق مزودي تخزين أندرويد](https://github.com/recloudstream/cloudstream/pull/3252) |
+
+[كل المساهمات المدمجة](https://github.com/pulls?q=is%3Apr+author%3ASamoTech+is%3Amerged+-user%3ASamoTech) · [الطلبات المفتوحة](https://github.com/pulls?q=is%3Apr+author%3ASamoTech+is%3Aopen+-user%3ASamoTech)
 
 ## التطبيقات والكتب
 
