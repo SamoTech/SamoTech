@@ -105,9 +105,9 @@ Sorted by last push, including automated updates.
 
 | Repository | Last push (UTC) | Language |
 |---|---|---|
-| [RepoSource-Registry](https://github.com/SamoTech/RepoSource-Registry) | 2026-12-31 | Python |
 | [Radio](https://github.com/SamoTech/Radio) | 2026-12-31 | HTML |
 | [ossama-hashim-portfolio](https://github.com/SamoTech/ossama-hashim-portfolio) | 2026-12-31 | HTML |
+| [RepoSource-Registry](https://github.com/SamoTech/RepoSource-Registry) | 2026-12-31 | Python |
 | [ebay-store](https://github.com/SamoTech/ebay-store) | 2026-12-30 | TypeScript |
 | [PolicyForge](https://github.com/SamoTech/PolicyForge) | 2026-12-30 | TypeScript |
 | [claude-skills-playbook](https://github.com/SamoTech/claude-skills-playbook) | 2026-12-30 | Python |
