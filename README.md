@@ -101,20 +101,20 @@ A station URL changes. A router update changes how a rule behaves. A new user ge
 <!-- GITHUB-DYNAMIC:START -->
 ## Recent repository activity
 
-Updated 2027-01-01 UTC · 50 public repositories · 284 followers
+Updated 2027-01-02 UTC · 50 public repositories · 286 followers
 
 Sorted by last push, including automated updates.
 
 | Repository | Last push (UTC) | Language |
 |---|---|---|
-| [ossama-hashim-portfolio](https://github.com/SamoTech/ossama-hashim-portfolio) | 2027-01-01 | HTML |
-| [Radio](https://github.com/SamoTech/Radio) | 2027-01-01 | HTML |
-| [PolicyForge](https://github.com/SamoTech/PolicyForge) | 2027-01-01 | TypeScript |
-| [RepoSource-Registry](https://github.com/SamoTech/RepoSource-Registry) | 2027-01-01 | Python |
+| [ossama-hashim-portfolio](https://github.com/SamoTech/ossama-hashim-portfolio) | 2027-01-02 | HTML |
+| [Radio](https://github.com/SamoTech/Radio) | 2027-01-02 | HTML |
+| [RepoSource-Registry](https://github.com/SamoTech/RepoSource-Registry) | 2027-01-02 | Python |
+| [PolicyForge](https://github.com/SamoTech/PolicyForge) | 2027-01-02 | TypeScript |
+| [opsai](https://github.com/SamoTech/opsai) | 2027-01-01 | Python |
+| [samotech.github.io](https://github.com/SamoTech/samotech.github.io) | 2027-01-01 | HTML |
 | [claude-skills-playbook](https://github.com/SamoTech/claude-skills-playbook) | 2027-01-01 | Python |
-| [samotech.github.io](https://github.com/SamoTech/samotech.github.io) | 2026-12-31 | HTML |
 | [ebay-store](https://github.com/SamoTech/ebay-store) | 2026-12-30 | TypeScript |
-| [mikrotik-blocker](https://github.com/SamoTech/mikrotik-blocker) | 2026-12-29 | JavaScript |
 
 [See all public repositories](https://github.com/SamoTech?tab=repositories)
 

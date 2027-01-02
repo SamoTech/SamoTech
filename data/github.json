@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-01T14:58:54.956Z",
+  "generatedAt": "2027-01-02T13:45:57.069Z",
   "profile": {
     "login": "SamoTech",
     "name": "Ossama Hashim",
     "bio": "IT Manager & Open Source Developer from Egypt. I build practical tools for networking, AI agents, automation, Android and the web.",
     "avatar": "https://avatars.githubusercontent.com/u/5285768?v=4",
     "htmlUrl": "https://github.com/SamoTech",
-    "followers": 284,
-    "following": 386,
+    "followers": 286,
+    "following": 387,
     "publicRepos": 50,
     "createdAt": "2013-08-22T10:20:56Z"
   },
@@ -19,7 +19,7 @@
       "url": "https://github.com/SamoTech/claude-skills-playbook",
       "homepage": "https://ossama-hashim.cv/books/claude-skills-for-small-business/",
       "language": "Python",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "topics": [
         "agent-skills",
@@ -33,7 +33,7 @@
         "skill-md",
         "small-business"
       ],
-      "updatedAt": "2027-01-01T08:41:52Z",
+      "updatedAt": "2027-01-02T00:28:34Z",
       "pushedAt": "2027-01-01T01:11:33Z"
     },
     {
@@ -47,7 +47,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-12-30T10:07:13Z",
-      "pushedAt": "2027-01-01T14:52:33Z"
+      "pushedAt": "2027-01-02T12:43:44Z"
     },
     {
       "name": "PolicyForge",
@@ -69,7 +69,7 @@
         "windows-security"
       ],
       "updatedAt": "2026-12-30T10:01:34Z",
-      "pushedAt": "2027-01-01T10:01:29Z"
+      "pushedAt": "2027-01-02T04:31:39Z"
     },
     {
       "name": "RepoSource-Registry",
@@ -82,7 +82,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-12-28T10:22:27Z",
-      "pushedAt": "2027-01-01T10:01:16Z"
+      "pushedAt": "2027-01-02T09:57:56Z"
     },
     {
       "name": "NextDNS-Telegram-Bot",
@@ -147,7 +147,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-12-09T16:53:56Z",
-      "pushedAt": "2026-12-22T21:11:18Z"
+      "pushedAt": "2027-01-01T23:28:58Z"
     },
     {
       "name": "skills-tree",
@@ -205,7 +205,7 @@
         "sdr"
       ],
       "updatedAt": "2026-11-25T10:03:50Z",
-      "pushedAt": "2027-01-01T14:44:48Z"
+      "pushedAt": "2027-01-02T10:23:38Z"
     },
     {
       "name": "DRIXL",
@@ -264,7 +264,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-09T16:23:41Z",
-      "pushedAt": "2026-12-31T21:06:29Z"
+      "pushedAt": "2027-01-02T11:26:57Z"
     },
     {
       "name": "samotech.github.io",
@@ -277,7 +277,7 @@
       "forks": 0,
       "topics": [],
       "updatedAt": "2026-11-01T14:22:15Z",
-      "pushedAt": "2026-12-31T21:06:35Z"
+      "pushedAt": "2027-01-01T23:05:34Z"
     },
     {
       "name": "stalker-to-m3u",
