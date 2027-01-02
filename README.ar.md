@@ -6,6 +6,8 @@
 
 أنا مدير تكنولوجيا معلومات في القاهرة، وبنشر شغلي المفتوح المصدر باسم **SamoTech**. لما قابلتني مشكلة في استهلاك باقة الإنترنت، احتجت أراجع طلبات الشبكة من الموبايل. الفكرة دي بقت بوت تليجرام أي حد يقدر يشغّله على حسابه ويدير من خلاله إعدادات NextDNS.
 
+أنا عضو في فريقي **Reviewers** و**Core Contributors** في [CodeHubbers](https://github.com/codehubbers). في مشروع OrbitOS، [براجع طلبات الدمج](https://github.com/codehubbers/OrbitOS/pull/331#pullrequestreview-6589735374) وبساهم في [تحسين إدارة النوافذ](https://github.com/codehubbers/OrbitOS/pull/247) و[كتابة اختبارات تمنع رجوع الأخطاء](https://github.com/codehubbers/OrbitOS/pull/268).
+
 ## مشاريع تقدر تجربها
 
 - [**Radio Atlas**](https://ossama-hashim.cv/tools/radio/) — استمع لمحطات الإنترنت واستكشف مستقبلات الراديو الحي بالعربي والإنجليزي. [الكود](https://github.com/SamoTech/Radio)

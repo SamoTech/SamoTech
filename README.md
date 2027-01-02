@@ -6,6 +6,8 @@
 
 I manage IT in Cairo and build open-source tools as **SamoTech**. Most of my projects start with a problem I run into myself.
 
+I’m a member of the **Reviewers** and **Core Contributors** teams at [CodeHubbers](https://github.com/codehubbers). In OrbitOS, I [review pull requests](https://github.com/codehubbers/OrbitOS/pull/331#pullrequestreview-6589735374) and contribute to [window management](https://github.com/codehubbers/OrbitOS/pull/247) and [regression testing](https://github.com/codehubbers/OrbitOS/pull/268).
+
 When my internet quota started disappearing, I wanted to see what my network was doing. DNS logs could tell me which hosts devices looked up, but not how many bytes they used. I built a [Telegram bot for NextDNS](https://github.com/SamoTech/NextDNS-Telegram-Bot) so I could review requests and manage filtering from my phone. You can deploy your own copy.
 
 ## Six projects to try
